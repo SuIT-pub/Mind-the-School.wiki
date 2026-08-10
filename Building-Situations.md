@@ -1,5 +1,3 @@
-> _This page is generated from `game/scripts/situations/situation_authoring_guide.md` in the main repo. Edit the source there and re-run `wiki/scripts/build-wiki.ps1` — do not edit this page directly in the wiki._
-
 > **Audience:** Developers who are comfortable with Python/Ren'Py but do not know
 > the *Mind the School* game system. This guide explains what Situations are, how
 > they work, what they can do, how to define them, and how to use them in a mod.
@@ -1394,5 +1392,5 @@ More in `game/scripts/conditions.rpy`.
 - `game/scripts/conditions.rpy` — condition toolkit
 - `game/scripts/effects.rpy` — effect types
 - `game/scripts/journal/pictograms.rpy` — pictogram registry ([§18](#18-pictograms-preview-marks))
-- `game/scripts/journal/unlockables_authoring_guide.md` — the Unlockable extension
+- [Building Unlockables](Building-Unlockables) — the Unlockable extension
 - `.cursor/skills/build-situation/` — skill/reference for building Situations

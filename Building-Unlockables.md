@@ -1,5 +1,3 @@
-> _This page is generated from `game/scripts/journal/unlockables_authoring_guide.md` in the main repo. Edit the source there and re-run `wiki/scripts/build-wiki.ps1` — do not edit this page directly in the wiki._
-
 > **Audience:** Developers who are comfortable with Python/Ren'Py and already know
 > the **Situation** system (see
 > [Building Situations](Building-Situations)).
@@ -242,9 +240,10 @@ Any `Condition` passed directly as an element goes into the visibility
 nothing more. They do **not** block the vote and are **not** shown as vote
 requirements.
 
-> **Migration note:** old vote-scoring conditions that were `blocking=False` must
-> be **dropped**, not turned into visibility gates. Visibility answers "from when is
-> this listed"; the vote's difficulty comes from the bars, not from conditions.
+> **Migration note:** old vote-scoring conditions (legacy `blocking=False` on
+> conditions) must be **dropped**, not turned into visibility gates. Visibility
+> answers "from when is this listed"; the vote's difficulty comes from the bars,
+> not from conditions.
 
 ### Faction bars (the PTA)
 
@@ -361,7 +360,7 @@ The manager handles the chain for you:
   gaps; a gap invalidates the whole group (`run_unlockables_test`). They need not
   start at 1.
 - **Auto prerequisite.** `apply_group_chain_conditions()` inserts a
-  `GameDataCondition("{key}_level", prev_index, True)` on each member so level *n*
+  `GameDataCondition("{key}_level", prev_index)` on each member so level *n*
   only becomes visible after level *n−1* is unlocked. Don't add this by hand.
 - **Atomic upgrade.** When a level unlocks, `apply_group_upgrade_transition`
   **reverts the previous member's content effects** before applying the new
@@ -662,8 +661,7 @@ lowercase and stable; it is part of the situation key.
 
 ### Visibility conditions are "from when listed", nothing else
 Do not smuggle vote difficulty into them. The vote's difficulty is the bars. Old
-`blocking=False` scoring conditions must be **removed**, not converted.
-
+vote-scoring conditions must be **removed**, not converted into visibility gates.
 ### Always supply real unlock effects
 `UnlockableUnlockEffect` only sets a flag. If the unlock is supposed to *do*
 something (open a building, set a rule flag, raise a level), that must be an
@@ -759,7 +757,7 @@ Situation self-test codes (700–793) still apply.
 
 ### Related files
 - `game/scripts/journal/unlockables.rpy` — `Unlockable`, `UnlockableManager`, `register_unlockables`, `load_unlockables`
-- `game/scripts/situations/situation_authoring_guide.md` — the Situation base (read first; pictograms in §18)
+- [Building Situations](Building-Situations) — the Situation base (read first; pictograms in §18)
 - `game/scripts/journal/pictograms.rpy` — pictogram registry
 - `game/scripts/effects.rpy` — `UnlockableUnlockEffect`, `BuildingOpen/CloseEffect`, `LevelEffect`, `MoneyEffect`
 - `game/scripts/conditions.rpy` — `UnlockableCondition`, `MoneyCondition`, `VoteProposalFreeCondition`

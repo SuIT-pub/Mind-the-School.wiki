@@ -24,7 +24,7 @@ sandbox, and how to add your own content as a mod.
 
 ---
 
-> This wiki is generated from the `wiki/` folder in the
-> [main repository](https://github.com/SuIT-pub/Mind-the-School). Developer guides
-> are built from their source in the codebase, so they never drift from the code.
-> See the repo's `wiki/README.md` for the build/sync workflow.
+> This wiki is maintained in the `wiki/` folder of the
+> [main repository](https://github.com/SuIT-pub/Mind-the-School) and published with a
+> sync script. Edit pages there, not directly on the wiki — see the repo's
+> `wiki/README.md` for the workflow.
