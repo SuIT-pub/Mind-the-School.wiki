@@ -522,7 +522,7 @@ This makes the full condition toolkit (AND/OR/NOT, StatCondition, TimeCondition,
 without touching their code.
 
 Options: `interpretation` (reading line), `note_type` (`observation` /
-`suspicion` / `insight` / `setback`, with color/label), `image` (instant photo),
+`suspicion` / `insight` / `setback`, with color/label), `image` (instant photo, 4:3 ratio),
 `layout` (layout variant, otherwise random). Once unlocked, a teaser stays
 unlocked (the ink is dry).
 
@@ -870,8 +870,7 @@ methods, not by `__init__`.
 exact click path ("The teachers seem more open."). `threshold_hint` states the
 concrete **what**, never the **where/how** ("Work on the curriculum draft in the
 office." rather than "Go to the office, pick work, trigger event X."). The appeal
-lies in the illusion of the player's own discovery. Keep the language consistent
-(German **or** English per Situation, matching the rest).
+lies in the illusion of the player's own discovery.
 
 ### Net rule of the layers
 Calibrate so that **wear + passive does not net out clearly positive**. Positive
@@ -891,7 +890,7 @@ automatically-added positive default resolution must be overridden with your own
 (with an effect, `DummyEffect()` at worst), and add a negative one.
 
 ### Use teasers sparingly
-Not every trigger needs a teaser. Rule of thumb: **at most two to three unsolved
+Not every trigger needs a teaser. Rule of thumb: **at most two to five unsolved
 `???????` teasers at once**, otherwise "mysterious" tips over into "messy". Every
 teaser needs at least one condition (self-test 700), otherwise it would never or
 immediately fire.
