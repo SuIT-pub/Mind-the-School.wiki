@@ -1237,13 +1237,15 @@ ownership so orphaned modifiers can be swept:
 keep metadata), `UPGRADE` (remove + recreate), `REMOVE` (final). A resource that
 stays silent until the sweep is a ghost → removed.
 
-**The wave barrier:** during the init/reload wave —
-`begin_check()` → systems load → each reports `end_check(owner)` → `finalize_check()`
-— ghosts are removed **only** in `finalize_check`, so a missing or disabled system
-never blocks the sweep. This is exactly why mod Situations must register inside the
-wave (see [§8](#8-implementing-situations-in-a-mod)): `track_modifier` writes into
-this registry (`owner="situations"`, `category=situation.key`), and an invalid
-Situation (failed self-test) has its category hibernated rather than lost.
+**The wave barrier:** during the init/reload wave — `begin_check()` → systems load
+(each `track`/`ping` marks its resources alive) → `finalize_check()` — ghosts (any
+tracked resource **not** pinged this wave) are removed **only** in `finalize_check`,
+so a missing or disabled system never blocks the sweep. This is exactly why mod
+Situations must register inside the wave (see
+[§8](#8-implementing-situations-in-a-mod)): `track_modifier` writes into this
+registry (`owner="situations"`, `category=situation.key`) and marks the resource
+pinged, and an invalid Situation (failed self-test) has its category hibernated
+rather than lost.
 
 ---
 

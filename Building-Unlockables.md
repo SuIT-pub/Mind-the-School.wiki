@@ -613,13 +613,12 @@ label load_unlockables_mymod:
 ```
 
 > **Register your label into `start_methods` — do not register from the init path.**
-> Unlockables ride the **same lifecycle wave** as Situations (they call
-> `situation_manager.load_situation` and end on `lifecycle_registry.end_check`).
-> The same reasoning as in the Situation guide applies verbatim: queue your label
-> with `register_start_method(...)` so it runs inside the `begin_check` →
-> `finalize_check` window, after the base loaders. Registering at init time can
-> leave modifiers/checks unswept. If your mod is missing, its Unlockables
-> soft-invalidate (state kept) and revive when it returns.
+> Unlockables ride the **same lifecycle wave** as Situations (they register through
+> `situation_manager.load_situation`). The same reasoning as in the Situation guide
+> applies verbatim: queue your label with `register_start_method(...)` so it runs
+> inside the `begin_check` → `finalize_check` window, after the base loaders.
+> Registering at init time can leave modifiers/checks unswept. If your mod is
+> missing, its Unlockables soft-invalidate (state kept) and revive when it returns.
 
 > **Image paths auto-redirect to your mod folder.** As with Situations, the
 > `thumbnail` (and any `Teaser(image=…)` / `Picto(...)`) captured while your

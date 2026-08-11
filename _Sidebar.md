@@ -14,6 +14,7 @@
 **🛠️ Developers**
 
 - [Overview](Developer-Guide)
+- [Modding — Quick Start](Modding)
 - [Building Situations](Building-Situations)
 - [Building Unlockables](Building-Unlockables)
 
@@ -25,3 +26,4 @@ _Systems_
 - [Effects](Effects)
 - [Modifiers](Modifiers)
 - [Options](Options)
+- [Paperdoll](Paperdoll)

@@ -177,8 +177,6 @@ constructor's own args: `MoneyEffect("cost", -1500, "ADD", EffectNoRevertOption(
 |-------------|------|
 | `EventEffect(event, *options)` | queue/run an event (`Event` / `EventStorage` / key) |
 | `EventSelectEffect(event, *options)` | present a selection among events (`Event`/key/list) |
-| `AddTempTimeEventEffect(event, *options)` | add a temporary time-triggered event |
-| `RemoveTempTimeEventEffect(id, *options)` | remove one by id |
 
 ### Unlockables & PTA
 
