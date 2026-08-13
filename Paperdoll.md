@@ -124,7 +124,7 @@ the game (see [Selectors §7](Selectors) and `images.rpy`):
 1. Every `<key>` in the pattern is replaced with the object's matching **value**.
 2. `refine_image_with_alternatives(pattern, alt_keys, **values)` generates the path
    **plus fallbacks**: for each key listed in `alt_keys`, a variant is produced where
-   that key is replaced by the wildcard `#` (so a missing per-level/mouth/state file
+   that key is replaced by the wildcard `$` (so a missing per-level/mouth/state file
    can fall back to a generic one).
 3. `find_available_images(...)` walks the candidates in priority order and returns
    the **first one that actually exists** (`renpy.loadable`). If none exist, the
@@ -525,7 +525,7 @@ y_override, rot_override, blur_override, zoom_override)`.
 ### Related files
 - `game/scripts/paperdoll.rpy` — manager, object, actions, presets, transforms, labels
 - `game/scripts/character.rpy` — `register_paperdoll` / `display` / `clear_display`, `PaperdollOverride` usage
-- `game/scripts/images.rpy` — `refine_image_with_alternatives` / `find_available_images` (`<key>` + `#` resolution); `Image_Series` (background `image[step]` source)
+- `game/scripts/images.rpy` — `refine_image_with_alternatives` / `find_available_images` (`<key>` + `$` resolution); `Image_Series` (background `image[step]` source)
 - `game/scripts/event.rpy` — creates/unloads the manager around each event
 - `game/scripts/debug.rpy` — `show_paperdoll_test`, the in-game editor
 - `game/scripts/events/new_management.rpy` — worked examples (register → display → clear)
