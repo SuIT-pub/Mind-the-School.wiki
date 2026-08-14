@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Elsie Johnson is a student in class 3A. She is in a relationship with
-[Yuriko Oshima](characters/Yuriko-Oshima/Yuriko-Oshima).
+[Yuriko Oshima](Yuriko-Oshima).
 
 ## Description
 
@@ -9,7 +9,7 @@ Elsie Johnson is a student in class 3A. She is in a relationship with
 - Bra size: 65D
 - Bust–waist–hips: 76–63–105 cm
 - Waist-to-hips: 0.689
-- In a relationship with [Yuriko Oshima](characters/Yuriko-Oshima/Yuriko-Oshima)
+- In a relationship with [Yuriko Oshima](Yuriko-Oshima)
 
 ## Portrait
 

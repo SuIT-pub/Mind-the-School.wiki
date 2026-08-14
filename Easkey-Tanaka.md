@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Easkey Tanaka is a student in class 3A. She is in a relationship with
-[Sakura Mori](characters/Sakura-Mori/Sakura-Mori).
+[Sakura Mori](Sakura-Mori).
 
 ## Description
 
@@ -9,7 +9,7 @@ Easkey Tanaka is a student in class 3A. She is in a relationship with
 - Bra size: 65DD (E)
 - Bust–waist–hips: 78–68–98 cm
 - Waist-to-hips: 0.689
-- In a relationship with [Sakura Mori](characters/Sakura-Mori/Sakura-Mori)
+- In a relationship with [Sakura Mori](Sakura-Mori)
 
 ## Portrait
 

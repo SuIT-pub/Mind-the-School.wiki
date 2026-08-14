@@ -1,7 +1,7 @@
 **Parent** · [All characters](Characters)
 
 Yuki Yamamoto is a parent character and the mother of
-[Soyoon Yamamoto](characters/Soyoon-Yamamoto/Soyoon-Yamamoto).
+[Soyoon Yamamoto](Soyoon-Yamamoto).
 
 ## Description
 
@@ -9,7 +9,7 @@ Yuki Yamamoto is a parent character and the mother of
 - Bra size: 65DD (E)
 - Bust–waist–hips: 77–67–94 cm
 - Waist-to-hips: 0.713
-- Mother of [Soyoon Yamamoto](characters/Soyoon-Yamamoto/Soyoon-Yamamoto)
+- Mother of [Soyoon Yamamoto](Soyoon-Yamamoto)
 
 ## Portrait
 

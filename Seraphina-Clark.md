@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Seraphina Clark is a student in class 3A. She is the twin sister of
-[Luna Clark](characters/Luna-Clark/Luna-Clark).
+[Luna Clark](Luna-Clark).
 
 ## Description
 
@@ -9,7 +9,7 @@ Seraphina Clark is a student in class 3A. She is the twin sister of
 - Bra size: 55DD (E)
 - Bust–waist–hips: 68–48–81 cm
 - Waist-to-hips: 0.587
-- Twin sister of [Luna Clark](characters/Luna-Clark/Luna-Clark)
+- Twin sister of [Luna Clark](Luna-Clark)
 - More active and open than her sister
 - A bit of a jokester
 

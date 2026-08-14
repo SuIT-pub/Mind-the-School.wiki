@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Sakura Mori is a student in class 3A. She is in a relationship with
-[Easkey Tanaka](characters/Easkey-Tanaka/Easkey-Tanaka).
+[Easkey Tanaka](Easkey-Tanaka).
 
 ## Description
 
@@ -9,7 +9,7 @@ Sakura Mori is a student in class 3A. She is in a relationship with
 - Bra size: 65C
 - Bust–waist–hips: 74–65–88 cm
 - Waist-to-hips: 0.737
-- In a relationship with [Easkey Tanaka](characters/Easkey-Tanaka/Easkey-Tanaka)
+- In a relationship with [Easkey Tanaka](Easkey-Tanaka)
 
 ## Portrait
 

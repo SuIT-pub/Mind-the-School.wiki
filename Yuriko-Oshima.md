@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Yuriko Oshima is a student in class 3A. She is in a relationship with
-[Elsie Johnson](characters/Elsie-Johnson/Elsie-Johnson).
+[Elsie Johnson](Elsie-Johnson).
 
 ## Description
 
@@ -9,7 +9,7 @@ Yuriko Oshima is a student in class 3A. She is in a relationship with
 - Bra size: 65C
 - Bust–waist–hips: 72–65–85 cm
 - Waist-to-hips: 0.768
-- In a relationship with [Elsie Johnson](characters/Elsie-Johnson/Elsie-Johnson)
+- In a relationship with [Elsie Johnson](Elsie-Johnson)
 - Mostly a loner, with slight depressive tendencies
 
 ## Portrait

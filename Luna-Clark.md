@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Luna Clark is a student in class 3A. She is the twin sister of
-[Seraphina Clark](characters/Seraphina-Clark/Seraphina-Clark).
+[Seraphina Clark](Seraphina-Clark).
 
 ## Description
 
@@ -9,7 +9,7 @@ Luna Clark is a student in class 3A. She is the twin sister of
 - Bra size: 55D
 - Bust–waist–hips: 65–48–81 cm
 - Waist-to-hips: 0.587
-- Twin sister of [Seraphina Clark](characters/Seraphina-Clark/Seraphina-Clark)
+- Twin sister of [Seraphina Clark](Seraphina-Clark)
 - More shy and reserved than her sister
 - A bit of a trickster
 

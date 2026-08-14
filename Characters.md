@@ -10,44 +10,44 @@ opens that character's page (description, portrait, and outfit cards).
 
 ## Students (Class 3A)
 
-- [Aona Komuro](characters/Aona-Komuro/Aona-Komuro)
-- [Easkey Tanaka](characters/Easkey-Tanaka/Easkey-Tanaka) — with [Sakura Mori](characters/Sakura-Mori/Sakura-Mori)
-- [Elsie Johnson](characters/Elsie-Johnson/Elsie-Johnson) — with [Yuriko Oshima](characters/Yuriko-Oshima/Yuriko-Oshima)
-- [Gloria Goto](characters/Gloria-Goto/Gloria-Goto)
-- [Luna Clark](characters/Luna-Clark/Luna-Clark) — twin of [Seraphina Clark](characters/Seraphina-Clark/Seraphina-Clark)
-- [Seraphina Clark](characters/Seraphina-Clark/Seraphina-Clark) — twin of [Luna Clark](characters/Luna-Clark/Luna-Clark)
-- [Hatano Miwa](characters/Hatano-Miwa/Hatano-Miwa)
-- [Ikushi Ito](characters/Ikushi-Ito/Ikushi-Ito)
-- [Ishimaru Maki](characters/Ishimaru-Maki/Ishimaru-Maki)
-- [Kokoro Nakamura](characters/Kokoro-Nakamura/Kokoro-Nakamura)
-- [Lin Kato](characters/Lin-Kato/Lin-Kato)
-- [Miwa Igarashi](characters/Miwa-Igarashi/Miwa-Igarashi)
-- [Sakura Mori](characters/Sakura-Mori/Sakura-Mori) — with [Easkey Tanaka](characters/Easkey-Tanaka/Easkey-Tanaka)
-- [Soyoon Yamamoto](characters/Soyoon-Yamamoto/Soyoon-Yamamoto) — daughter of [Yuki Yamamoto](characters/Yuki-Yamamoto/Yuki-Yamamoto)
-- [Yuriko Oshima](characters/Yuriko-Oshima/Yuriko-Oshima) — with [Elsie Johnson](characters/Elsie-Johnson/Elsie-Johnson)
+- [Aona Komuro](Aona-Komuro)
+- [Easkey Tanaka](Easkey-Tanaka) — with [Sakura Mori](Sakura-Mori)
+- [Elsie Johnson](Elsie-Johnson) — with [Yuriko Oshima](Yuriko-Oshima)
+- [Gloria Goto](Gloria-Goto)
+- [Luna Clark](Luna-Clark) — twin of [Seraphina Clark](Seraphina-Clark)
+- [Seraphina Clark](Seraphina-Clark) — twin of [Luna Clark](Luna-Clark)
+- [Hatano Miwa](Hatano-Miwa)
+- [Ikushi Ito](Ikushi-Ito)
+- [Ishimaru Maki](Ishimaru-Maki)
+- [Kokoro Nakamura](Kokoro-Nakamura)
+- [Lin Kato](Lin-Kato)
+- [Miwa Igarashi](Miwa-Igarashi)
+- [Sakura Mori](Sakura-Mori) — with [Easkey Tanaka](Easkey-Tanaka)
+- [Soyoon Yamamoto](Soyoon-Yamamoto) — daughter of [Yuki Yamamoto](Yuki-Yamamoto)
+- [Yuriko Oshima](Yuriko-Oshima) — with [Elsie Johnson](Elsie-Johnson)
 
 ## Teachers
 
-- [Chloe Garcia](characters/Chloe-Garcia/Chloe-Garcia) — Art, Music
-- [Finola Ryan](characters/Finola-Ryan/Finola-Ryan) — English, History
-- [Lily Anderson](characters/Lily-Anderson/Lily-Anderson) — Math, Sciences
-- [Yulan Chen](characters/Yulan-Chen/Yulan-Chen) — History, Politics
-- [Zoe Parker](characters/Zoe-Parker/Zoe-Parker) — Physical Education, Health
+- [Chloe Garcia](Chloe-Garcia) — Art, Music
+- [Finola Ryan](Finola-Ryan) — English, History
+- [Lily Anderson](Lily-Anderson) — Math, Sciences
+- [Yulan Chen](Yulan-Chen) — History, Politics
+- [Zoe Parker](Zoe-Parker) — Physical Education, Health
 
 ## Administrative Staff
 
-- [Emiko Langley](characters/Emiko-Langley/Emiko-Langley) — Secretary
-- [Linh Nguyen](characters/Linh-Nguyen/Linh-Nguyen) — Nurse
+- [Emiko Langley](Emiko-Langley) — Secretary
+- [Linh Nguyen](Linh-Nguyen) — Nurse
 
 ## Parents
 
-- [Adelaide Hall](characters/Adelaide-Hall/Adelaide-Hall) — Kitchen Mother
-- [Nubia Davis](characters/Nubia-Davis/Nubia-Davis)
-- [Yuki Yamamoto](characters/Yuki-Yamamoto/Yuki-Yamamoto) — mother of [Soyoon Yamamoto](characters/Soyoon-Yamamoto/Soyoon-Yamamoto)
+- [Adelaide Hall](Adelaide-Hall) — Kitchen Mother
+- [Nubia Davis](Nubia-Davis)
+- [Yuki Yamamoto](Yuki-Yamamoto) — mother of [Soyoon Yamamoto](Soyoon-Yamamoto)
 
 ## Administration
 
-- [Midoriya Izuku](characters/Midoriya-Izuku/Midoriya-Izuku) — Headmaster (player character)
+- [Midoriya Izuku](Midoriya-Izuku) — Headmaster (player character)
 
 ## Adding images
 

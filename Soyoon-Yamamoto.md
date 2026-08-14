@@ -1,7 +1,7 @@
 **Class 3A · Student** · [All characters](Characters)
 
 Soyoon Yamamoto is a student in class 3A. She is the daughter of
-[Yuki Yamamoto](characters/Yuki-Yamamoto/Yuki-Yamamoto).
+[Yuki Yamamoto](Yuki-Yamamoto).
 
 ## Description
 
@@ -9,7 +9,7 @@ Soyoon Yamamoto is a student in class 3A. She is the daughter of
 - Bra size: 60C
 - Bust–waist–hips: 68–91–92 cm
 - Waist-to-hips: 0.664
-- Daughter of [Yuki Yamamoto](characters/Yuki-Yamamoto/Yuki-Yamamoto)
+- Daughter of [Yuki Yamamoto](Yuki-Yamamoto)
 
 ## Portrait
 
