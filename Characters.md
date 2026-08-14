@@ -47,7 +47,7 @@ opens that character's page (description, portrait, and outfit cards).
 
 ## Administration
 
-- [Midoriya Izuku](Midoriya-Izuku) — Headmaster (player character)
+- [Mark Benson](Headmaster) — Headmaster (player character)
 
 ## Adding images
 
