@@ -91,6 +91,7 @@ _Parents_
 <summary>Modding — Quick Start</summary>
 
 - [Modding — Quick Start](Modding)
+- [Requirements](Modding#requirements)
 - [Quick start (the whole path)](Modding#quick-start-the-whole-path)
 - [How a mod plugs in](Modding#1-how-a-mod-plugs-in)
 - [Folder layout](Modding#2-folder-layout)

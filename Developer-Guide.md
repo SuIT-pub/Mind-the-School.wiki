@@ -20,6 +20,8 @@ pip install -r requirements.txt
 python tools/download_assets.py
 ```
 
+On Windows you can also double-click `tools/Download Assets.bat`.
+
 No Cloudflare account or credentials are required. The script compares your local
 install (`game/.asset-version`) with the remote version and only downloads when an
 update is available. Run the same command again whenever a new asset version is
