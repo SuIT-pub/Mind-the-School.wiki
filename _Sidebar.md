@@ -67,6 +67,8 @@ _Administration_
 
 **🛠️ Developers**
 
+<blockquote>
+
 <details>
 <summary>Overview</summary>
 
@@ -98,7 +100,11 @@ _Administration_
 
 </details>
 
-_Content guides_
+</blockquote>
+
+#### Content guides
+
+<blockquote>
 
 <details>
 <summary>Building Situations</summary>
@@ -153,7 +159,11 @@ _Content guides_
 
 </details>
 
-_Systems_
+</blockquote>
+
+#### Systems
+
+<blockquote>
 
 <details>
 <summary>Events</summary>
@@ -319,3 +329,5 @@ _Systems_
 - [Reference](Images#17-reference)
 
 </details>
+
+</blockquote>
