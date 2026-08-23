@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Miwa Igarashi
+
+**Class 3A · Student**
 
 Miwa Igarashi is a student in class 3A. She likes dancing.
 

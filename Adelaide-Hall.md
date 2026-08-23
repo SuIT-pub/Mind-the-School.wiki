@@ -1,4 +1,6 @@
-**Parent · Kitchen Mother** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Parents](Characters#parents) › Adelaide Hall
+
+**Parent · Kitchen Mother**
 
 Adelaide Hall works in the cafeteria as Kitchen Mother.
 

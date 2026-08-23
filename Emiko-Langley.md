@@ -1,4 +1,6 @@
-**Administrative staff · Secretary** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Staff](Characters#staff) › Emiko Langley
+
+**Administrative staff · Secretary**
 
 Emiko Langley is the school secretary.
 

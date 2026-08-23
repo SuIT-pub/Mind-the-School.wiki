@@ -1,4 +1,6 @@
-**Teacher** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Lily Anderson
+
+**Teacher**
 
 Lily Anderson teaches Math and Sciences.
 

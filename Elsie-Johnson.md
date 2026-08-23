@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Elsie Johnson
+
+**Class 3A · Student**
 
 Elsie Johnson is a student in class 3A. She is in a relationship with
 [Yuriko Oshima](Yuriko-Oshima).

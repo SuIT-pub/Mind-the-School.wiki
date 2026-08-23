@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Luna Clark
+
+**Class 3A · Student**
 
 Luna Clark is a student in class 3A. She is the twin sister of
 [Seraphina Clark](Seraphina-Clark).

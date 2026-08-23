@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Soyoon Yamamoto
+
+**Class 3A · Student**
 
 Soyoon Yamamoto is a student in class 3A. She is the daughter of
 [Yuki Yamamoto](Yuki-Yamamoto).

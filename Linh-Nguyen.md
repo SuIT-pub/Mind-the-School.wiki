@@ -1,4 +1,6 @@
-**Administrative staff · Nurse** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Staff](Characters#staff) › Linh Nguyen
+
+**Administrative staff · Nurse**
 
 Linh Nguyen is the nurse. She works at the hospital in the city.
 

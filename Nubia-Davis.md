@@ -1,4 +1,6 @@
-**Parent** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Parents](Characters#parents) › Nubia Davis
+
+**Parent**
 
 Nubia Davis is a parent character.
 

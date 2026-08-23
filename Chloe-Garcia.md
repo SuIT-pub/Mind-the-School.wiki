@@ -1,4 +1,6 @@
-**Teacher** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Chloe Garcia
+
+**Teacher**
 
 Chloe Garcia teaches Art and Music.
 

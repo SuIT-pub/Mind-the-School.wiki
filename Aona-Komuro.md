@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Aona Komuro
+
+**Class 3A · Student**
 
 Aona Komuro is a student in class 3A.
 

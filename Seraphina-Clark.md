@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Seraphina Clark
+
+**Class 3A · Student**
 
 Seraphina Clark is a student in class 3A. She is the twin sister of
 [Luna Clark](Luna-Clark).

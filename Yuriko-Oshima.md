@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Yuriko Oshima
+
+**Class 3A · Student**
 
 Yuriko Oshima is a student in class 3A. She is in a relationship with
 [Elsie Johnson](Elsie-Johnson).

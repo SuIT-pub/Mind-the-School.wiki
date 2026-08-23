@@ -1,4 +1,6 @@
-**Teacher** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Finola Ryan
+
+**Teacher**
 
 Finola Ryan teaches English and History.
 

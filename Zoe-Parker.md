@@ -1,4 +1,6 @@
-**Teacher** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Zoe Parker
+
+**Teacher**
 
 Zoe Parker teaches Physical Education and Health.
 

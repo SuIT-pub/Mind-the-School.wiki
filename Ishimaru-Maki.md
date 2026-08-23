@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Ishimaru Maki
+
+**Class 3A · Student**
 
 Ishimaru Maki is a student in class 3A.
 

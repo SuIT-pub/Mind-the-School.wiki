@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Lin Kato
+
+**Class 3A · Student**
 
 Lin Kato is a student in class 3A.
 

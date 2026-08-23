@@ -1,3 +1,5 @@
+[Home](Home) › Characters
+
 The cast of **Mind the School**, grouped as they are in the game. Each name
 opens that character's page (description, portrait, and outfit cards).
 
@@ -8,6 +10,7 @@ opens that character's page (description, portrait, and outfit cards).
 > re-export. Placeholders are in each folder until the real cards are dropped in;
 > see [Adding images](#adding-images).
 
+<a id="students"></a>
 ## Students (Class 3A)
 
 - [Aona Komuro](Aona-Komuro)
@@ -26,6 +29,7 @@ opens that character's page (description, portrait, and outfit cards).
 - [Soyoon Yamamoto](Soyoon-Yamamoto) — daughter of [Yuki Yamamoto](Yuki-Yamamoto)
 - [Yuriko Oshima](Yuriko-Oshima) — with [Elsie Johnson](Elsie-Johnson)
 
+<a id="teachers"></a>
 ## Teachers
 
 - [Chloe Garcia](Chloe-Garcia) — Art, Music
@@ -34,17 +38,20 @@ opens that character's page (description, portrait, and outfit cards).
 - [Yulan Chen](Yulan-Chen) — History, Politics
 - [Zoe Parker](Zoe-Parker) — Physical Education, Health
 
+<a id="staff"></a>
 ## Administrative Staff
 
 - [Emiko Langley](Emiko-Langley) — Secretary
 - [Linh Nguyen](Linh-Nguyen) — Nurse
 
+<a id="parents"></a>
 ## Parents
 
 - [Adelaide Hall](Adelaide-Hall) — Kitchen Mother
 - [Nubia Davis](Nubia-Davis)
 - [Yuki Yamamoto](Yuki-Yamamoto) — mother of [Soyoon Yamamoto](Soyoon-Yamamoto)
 
+<a id="administration"></a>
 ## Administration
 
 - [Mark Benson](Headmaster) — Headmaster (player character)

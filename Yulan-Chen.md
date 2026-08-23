@@ -1,4 +1,6 @@
-**Teacher** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Yulan Chen
+
+**Teacher**
 
 Yulan Chen teaches History and Politics.
 

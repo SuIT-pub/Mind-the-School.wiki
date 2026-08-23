@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Ikushi Ito
+
+**Class 3A · Student**
 
 Ikushi Ito is a student in class 3A.
 

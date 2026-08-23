@@ -1,4 +1,6 @@
-**Parent** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Parents](Characters#parents) › Yuki Yamamoto
+
+**Parent**
 
 Yuki Yamamoto is a parent character and the mother of
 [Soyoon Yamamoto](Soyoon-Yamamoto).

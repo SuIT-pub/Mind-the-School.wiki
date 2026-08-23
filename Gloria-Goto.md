@@ -1,4 +1,6 @@
-**Class 3A · Student** · [All characters](Characters)
+[Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Gloria Goto
+
+**Class 3A · Student**
 
 Gloria Goto is a student in class 3A.
 
