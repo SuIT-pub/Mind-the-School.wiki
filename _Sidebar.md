@@ -79,6 +79,7 @@ _Parents_
 <summary>Overview</summary>
 
 - [Developer Overview](Developer-Guide)
+- [Getting the game assets](Developer-Guide#getting-the-game-assets)
 - [Content guides](Developer-Guide#content-guides)
 - [System guides](Developer-Guide#system-guides)
 - [How the pieces fit together](Developer-Guide#how-the-pieces-fit-together)

@@ -12,6 +12,9 @@
 
 ## Quick start (the whole path)
 
+0. **Get the base game assets** — clone the repo, then run
+   `pip install -r requirements.txt` and `python tools/download_assets.py`.
+   See [Getting the game assets](Developer-Guide#getting-the-game-assets) for details.
 1. **Make a folder** `game/mods/MyMod/` and a file `game/mods/MyMod/my_mod.rpy`.
    Ren'Py auto-loads every `.rpy` under `game/`, mods included — no manifest needed.
 2. **Register the mod** very early so it appears in the in-game mod list:
