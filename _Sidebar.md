@@ -7,7 +7,16 @@
 **🎮 Players**
 
 - [Player Guide](Player-Guide)
-- [Walkthroughs](Player-Walkthroughs)
+
+<details>
+<summary>Walkthroughs</summary>
+
+- [Overview](Player-Walkthroughs)
+- [Story chains](Walkthrough-Event-Chains)
+- [Unlocks](Walkthrough-Unlocks)
+- [Locations](Walkthrough-Locations)
+
+</details>
 
 <details>
 <summary>Characters</summary>
