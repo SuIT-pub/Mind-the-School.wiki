@@ -42,6 +42,7 @@ _Teachers_
 
 _Staff_
 
+- [Headmaster](Headmaster)
 - [Emiko Langley](Emiko-Langley)
 - [Linh Nguyen](Linh-Nguyen)
 
@@ -50,10 +51,6 @@ _Parents_
 - [Adelaide Hall](Adelaide-Hall)
 - [Nubia Davis](Nubia-Davis)
 - [Yuki Yamamoto](Yuki-Yamamoto)
-
-_Administration_
-
-- [Headmaster](Headmaster)
 
 </details>
 

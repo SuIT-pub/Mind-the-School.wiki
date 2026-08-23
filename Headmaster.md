@@ -1,6 +1,6 @@
-[Home](Home) › [Characters](Characters) › [Administration](Characters#administration) › Headmaster
+[Home](Home) › [Characters](Characters) › [Staff](Characters#staff) › Headmaster
 
-**Administration · Headmaster**
+**Administrative staff · Headmaster**
 
 The player character.
 
