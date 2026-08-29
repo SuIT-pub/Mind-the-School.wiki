@@ -11,6 +11,17 @@ Ishimaru Maki is a student in class 3A.
 - Bust–waist–hips: 75–68–91 cm
 - Waist-to-hips: 0.743
 
+## Personality
+
+Enthusiastic, fun-loving, and a little clumsy. Ishimaru is a dedicated
+guitarist — it's her clear passion and her instant answer to "favourite hobby" —
+and she's the type who brings the card game and keeps the group entertained. Warm
+and quick to apologise when she bumps into things or people.
+
+**Level progression.** Her upbeat, game-for-anything streak carries her along as
+the campus climate rises (see [School Levels](School-Levels)); she joins in
+readily without being the one leading it.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ishimaru-Maki/HS2ChaF_20240813204404331_Ishimaru%20Maki_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ishimaru-Maki/HS2ChaF_20240813204404331_Ishimaru%20Maki_SuIT.png" alt="Ishimaru Maki" width="480"></a>

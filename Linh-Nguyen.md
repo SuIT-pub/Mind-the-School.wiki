@@ -12,6 +12,14 @@ Linh Nguyen is the nurse. She works at the hospital in the city.
 - Waist-to-hips: 0.738
 - Nurse at the hospital in the city
 
+## Personality
+
+Kind, professional, and generous. A nurse at the hospital in the city and a
+friend of [Zoe Parker](Zoe-Parker), Linh steps in to help with the students'
+health checkups — doing the first round for free. Helpful and easygoing.
+
+*(Characterisation is currently based on limited in-game material.)*
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Linh-Nguyen/HS2ChaF_20250401093612359_Linh%20Nguyen_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Linh-Nguyen/HS2ChaF_20250401093612359_Linh%20Nguyen_SuIT.png" alt="Linh Nguyen" width="480"></a>

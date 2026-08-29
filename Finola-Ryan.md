@@ -12,6 +12,20 @@ Finola Ryan teaches English and History.
 - Waist-to-hips: 0.745
 - Subjects: English, History
 
+## Personality
+
+Dutiful, methodical, and conscientious. Finola takes her responsibilities as a
+teacher seriously and does things properly; she's a touch reserved and easily
+embarrassed, but fundamentally honest — she won't lie even when the truthful
+answer costs her composure.
+
+**Level progression.** At low levels she's prim and proper, blushes at the
+subject, but answers straight when pressed. As the campus climate rises (see
+[School Levels](School-Levels)), the primness erodes while the diligence stays:
+she'll participate and demonstrate because it's her job and she's thorough about
+her job, the reserve giving way to a matter-of-fact, almost clinical
+thoroughness. Her professionalism is the constant thread across every level.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Finola-Ryan/HS2ChaF_20240813200347721_Finola%20Ryan_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Finola-Ryan/HS2ChaF_20240813200347721_Finola%20Ryan_SuIT.png" alt="Finola Ryan" width="480"></a>

@@ -12,6 +12,21 @@ Zoe Parker teaches Physical Education and Health.
 - Waist-to-hips: 0.692
 - Subjects: Physical Education, Health
 
+## Personality
+
+The conscience of the staff. Zoe is caring, protective, and safety-first with
+her students — she'll push back on the Headmaster directly when she thinks he's
+gone too far ("don't you think that is a bit too much?"). Professional and
+proactive: she runs her PE and yoga classes with real duty of care ("don't push
+too hard, it's not a competition"), and solves problems by reaching out — she
+brings in her nurse friend [Linh Nguyen](Linh-Nguyen) for the students' checkups,
+arranged for free.
+
+**Level progression.** Her protective instinct is the constant. As the campus
+climate rises (see [School Levels](School-Levels)) she's the staff member most
+likely to keep worrying about the girls' wellbeing even as the culture around her
+stops.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Zoe-Parker/HS2ChaF_20240813200235017_Zoe%20Parker_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Zoe-Parker/HS2ChaF_20240813200235017_Zoe%20Parker_SuIT.png" alt="Zoe Parker" width="480"></a>

@@ -15,6 +15,19 @@ Luna Clark is a student in class 3A. She is the twin sister of
 - More shy and reserved than her sister
 - A bit of a trickster
 
+## Personality
+
+The quieter Clark twin — shy and reserved next to her sister
+[Seraphina](Seraphina-Clark), but with a sly, mischievous trickster streak under
+the timidity. Luna tends to follow Seraphina's lead rather than set the pace
+herself.
+
+**Level progression.** She lags about half a step behind her sister at every
+stage of the campus climate (see [School Levels](School-Levels)), needing
+Seraphina's cover before she'll open up. As she grows more comfortable at higher
+levels, the trickster side surfaces more freely — the shyness was always partly
+a cover for it.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Luna-Clark/HS2ChaF_20240813204436795_Luna%20Clark_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Luna-Clark/HS2ChaF_20240813204436795_Luna%20Clark_SuIT.png" alt="Luna Clark" width="480"></a>

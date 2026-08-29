@@ -11,6 +11,14 @@ Nubia Davis is a parent character.
 - Bust–waist–hips: 88–68–97 cm
 - Waist-to-hips: 0.697
 
+## Personality
+
+Level-headed and pragmatic. At the PTA Nubia is the mediating voice — she'll ask
+for time to think a contested question over, then fairly agree to put it to a vote
+rather than block it outright. Reasonable and fair-minded.
+
+*(Characterisation is currently based on limited in-game material.)*
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Nubia-Davis/HS2ChaF_20240813195911453_Nubia%20Davis_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Nubia-Davis/HS2ChaF_20240813195911453_Nubia%20Davis_SuIT.png" alt="Nubia Davis" width="480"></a>

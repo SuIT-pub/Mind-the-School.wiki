@@ -11,6 +11,18 @@ Kokoro Nakamura is a student in class 3A.
 - Bust–waist–hips: 76–66–89 cm
 - Waist-to-hips: 0.739
 
+## Personality
+
+Shy, modest, and quick to fluster — when she's pushed out of her comfort zone
+(an embarrassing outfit, an awkward moment) she wells up rather than pushes back.
+Underneath, though, she's genuinely curious, asking frank, almost clinical
+questions about sex and the body once the subject is opened.
+
+**Level progression.** At low levels the shyness dominates and mortification
+comes easily. As the campus climate rises (see [School Levels](School-Levels)),
+her curiosity increasingly wins out over the embarrassment, though she never
+becomes brazen about it.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/HS2ChaF_20240813203223902_Kokoro%20Nakamura_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/HS2ChaF_20240813203223902_Kokoro%20Nakamura_SuIT.png" alt="Kokoro Nakamura" width="480"></a>

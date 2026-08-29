@@ -13,6 +13,16 @@ Soyoon Yamamoto is a student in class 3A. She is the daughter of
 - Waist-to-hips: 0.664
 - Daughter of [Yuki Yamamoto](Yuki-Yamamoto)
 
+## Personality
+
+Enthusiastic but shy — Soyoon lights up at a fun idea ("that would be
+awesome!") but goes quiet and timid when the spotlight lands on her directly.
+She's the daughter of [Yuki Yamamoto](Yuki-Yamamoto).
+
+**Level progression.** As the campus climate rises (see [School Levels](School-Levels))
+her enthusiasm surfaces more readily than her shyness.
+*(Characterisation is currently based on limited in-game material.)*
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/HS2ChaF_20240813203427301_Soyoon%20Yamamoto_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/HS2ChaF_20240813203427301_Soyoon%20Yamamoto_SuIT.png" alt="Soyoon Yamamoto" width="480"></a>

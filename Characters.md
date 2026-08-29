@@ -9,6 +9,11 @@ portrait or name to open that character's page.
 > page to open the raw file, then save it **under the same name** — do not
 > rename, recompress, or re-export.
 
+Outfit galleries are labeled **Level 00–10**. Those numbers are the school-level
+scale (campus climate). What each step should look and sound like is on
+**[School Levels](School-Levels)** — Level 00 is the pre-game conservative card;
+playable climate starts at 1.
+
 <a id="students"></a>
 ## Students (Class 3A)
 

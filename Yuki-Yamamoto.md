@@ -13,6 +13,16 @@ Yuki Yamamoto is a parent character and the mother of
 - Waist-to-hips: 0.713
 - Mother of [Soyoon Yamamoto](Soyoon-Yamamoto)
 
+## Personality
+
+A protective, conservative parent. Yuki's reflex is that these things belong at
+home with the parents, and she voices her doubts plainly — but she can see the
+benefits when they're laid out, and comes around rather than digging in. She's
+the mother of [Soyoon Yamamoto](Soyoon-Yamamoto).
+
+**Level progression.** As the campus climate rises (see [School Levels](School-Levels))
+she's persuadable, following rather than resisting once the argument is made.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuki-Yamamoto/HS2ChaF_20240813195639355_Yuki%20Yamamoto_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuki-Yamamoto/HS2ChaF_20240813195639355_Yuki%20Yamamoto_SuIT.png" alt="Yuki Yamamoto" width="480"></a>

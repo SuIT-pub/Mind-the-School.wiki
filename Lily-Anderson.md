@@ -12,6 +12,19 @@ Lily Anderson teaches Math and Sciences.
 - Waist-to-hips: 0.705
 - Subjects: Math, Sciences
 
+## Personality
+
+Conscientious, anxious, and overworked. Lily grades past midnight, runs herself
+toward burnout, and worries — her instinct on sex education is a conservative
+"won't this just make them worse?" She cares deeply about her students and
+carries it heavily, keeping a composed professional register that's distinct from
+how frayed she is underneath. She teaches Math and Sciences.
+
+**Level progression.** Her worry and dutifulness are constant. As the campus
+climate rises (see [School Levels](School-Levels)) she's pulled along anxiously
+rather than eagerly, still fretting over consequences the others have stopped
+noticing.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lily-Anderson/HS2ChaF_20240813200119950_Lily%20Anderson_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lily-Anderson/HS2ChaF_20240813200119950_Lily%20Anderson_SuIT.png" alt="Lily Anderson" width="480"></a>

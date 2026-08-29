@@ -12,6 +12,18 @@ Chloe Garcia teaches Art and Music.
 - Waist-to-hips: 0.675
 - Subjects: Art, Music
 
+## Personality
+
+Propriety-minded and cautious, but reasonable. Chloe's first instinct on
+anything risqué is decorum and "what will the parents and community think" — she
+worries about appearances — but she's persuadable by a good argument and willing
+to give things a chance rather than simply obstruct. She teaches Art and Music.
+
+**Level progression.** At low levels she's one of the brakes on anything
+explicit. As the campus climate rises (see [School Levels](School-Levels)) that
+propriety erodes under the weight of the culture, though she's slower to let go
+of it than most.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Chloe-Garcia/HS2ChaF_20240813200155185_Chloe%20Garcia_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Chloe-Garcia/HS2ChaF_20240813200155185_Chloe%20Garcia_SuIT.png" alt="Chloe Garcia" width="480"></a>

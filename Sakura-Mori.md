@@ -13,6 +13,19 @@ Sakura Mori is a student in class 3A. She is in a relationship with
 - Waist-to-hips: 0.737
 - In a relationship with [Easkey Tanaka](Easkey-Tanaka)
 
+## Personality
+
+Diligent, bright, and practical. Sakura pays attention, gives clear,
+well-reasoned answers in class, and tends to notice the sensible problem
+everyone else missed. She works hard even when it's uncomfortable and cooperates
+readily. She's in a steady relationship with [Easkey Tanaka](Easkey-Tanaka), and
+is the more capable, level-headed of the two.
+
+**Level progression.** Her conscientiousness is the constant. As the campus
+climate rises (see [School Levels](School-Levels)) she approaches sex the way she
+approaches schoolwork — willing, practical, and unflustered, rather than either
+shy or showy.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Sakura-Mori/HS2ChaF_20240813204222816_Sakura%20Mori_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Sakura-Mori/HS2ChaF_20240813204222816_Sakura%20Mori_SuIT.png" alt="Sakura Mori" width="480"></a>

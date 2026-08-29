@@ -12,6 +12,19 @@ Miwa Igarashi is a student in class 3A. She likes dancing.
 - Waist-to-hips: 0.739
 - Likes dancing
 
+## Personality
+
+Cheerful and expressive, with a real love of dancing that doubles as her main
+outlet for confidence. Early in the game, though, Miwa is self-conscious about
+her body — specifically her small chest, after being teased about it by
+[Aona Komuro](Aona-Komuro). That conflict is one of her defining early arcs.
+
+**Level progression.** At the low levels the teasing is still live and it
+stings; she's insecure and hurt by it. Once the conflict is resolved (around
+level 3–4), she grows steadily more confident in her own skin, and as the campus
+climate rises (see [School Levels](School-Levels)) she uses her body and her
+dancing more and more boldly. Her arc is insecurity turning into self-possession.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Miwa-Igarashi/HS2ChaF_20240813204250145_Miwa%20Igarashi_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Miwa-Igarashi/HS2ChaF_20240813204250145_Miwa%20Igarashi_SuIT.png" alt="Miwa Igarashi" width="480"></a>

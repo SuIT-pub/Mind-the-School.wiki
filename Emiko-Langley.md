@@ -12,6 +12,20 @@ Emiko Langley is the school secretary.
 - Waist-to-hips: 0.665
 - Role: Secretary
 
+## Personality
+
+Warm, teasing, and utterly devoted to the Headmaster. As his secretary Emiko is
+competent and always on top of his schedule, but in private she's playful,
+forward, and sexually confident — quick with a caretaking gesture and quicker
+with a tease. She's the Headmaster's closest ally and confidante, comfortable
+slipping between dry professionalism, flirtation, and open devotion.
+
+**Level progression.** Emiko's personal track starts ahead of the student body
+(she begins around level 5). Across the campus climate (see
+[School Levels](School-Levels)) she's consistently the most openly, warmly
+forward figure in the Headmaster's orbit, rather than someone who has to be
+brought along.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Emiko-Langley/HS2ChaF_20240813200019669_Emiko%20Langley_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Emiko-Langley/HS2ChaF_20240813200019669_Emiko%20Langley_SuIT.png" alt="Emiko Langley" width="480"></a>

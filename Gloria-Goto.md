@@ -11,6 +11,23 @@ Gloria Goto is a student in class 3A.
 - Bust–waist–hips: 73–57–82 cm
 - Waist-to-hips: 0.693
 
+## Personality
+
+An analytical nerd, endlessly and bluntly curious. Gloria treats bodies, sex,
+and other people's private lives as fascinating subject matter to be catalogued
+and understood. Her default register is a flat, clinical deadpan — but let a
+genuinely interesting data point surface and the deadpan cracks into eager,
+over-explaining rambling. She asks the questions everyone else is too
+embarrassed to voice, purely because she wants to know.
+
+**Level progression.** At low levels her curiosity is academic and innocent —
+she asks blunt biological questions that mortify the room without meaning
+anything by them. As the campus climate rises (see [School Levels](School-Levels)),
+the same detached curiosity turns toward sex directly: she surveys, records,
+experiments, wants the numbers. Her own arousal, when it comes, never interrupts
+the analysis — she'll narrate her own mechanics as calmly as anyone else's. The
+constant is detachment-as-lens.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/HS2ChaF_20240813203321835_Gloria%20Goto_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/HS2ChaF_20240813203321835_Gloria%20Goto_SuIT.png" alt="Gloria Goto" width="480"></a>

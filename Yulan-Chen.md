@@ -12,6 +12,18 @@ Yulan Chen teaches History and Politics.
 - Waist-to-hips: 0.751
 - Subjects: History, Politics
 
+## Personality
+
+Precise, guarded, and rule-minded. Yulan asks the procedural question everyone
+else skips (is attendance mandatory? how do we handle the backlash?), respects
+hard evidence and competence, and keeps her distance until someone earns it. She
+teaches History and Politics.
+
+**Level progression.** She thaws slowly, and only to demonstrated competence. As
+the campus climate rises (see [School Levels](School-Levels)) her guard comes
+down by degrees, on her own terms rather than the crowd's.
+*(Characterisation draws partly on limited in-game material.)*
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yulan-Chen/HS2ChaF_20240813200315251_Yulan%20Chen_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yulan-Chen/HS2ChaF_20240813200315251_Yulan%20Chen_SuIT.png" alt="Yulan Chen" width="480"></a>

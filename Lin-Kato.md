@@ -11,6 +11,18 @@ Lin Kato is a student in class 3A.
 - Bust–waist–hips: 70–63–94 cm
 - Waist-to-hips: 0.663
 
+## Personality
+
+Sociable, easygoing, and funny — Lin is the one who keeps the fun going. She
+organises the games, eggs everyone on, cracks jokes, and loves dumb internet cat
+videos. Practical and unpretentious, she's a bit of a ringleader in her friend
+group, though she'll deflect with a quick "I'm not that kind of person" when a
+dare cuts too close.
+
+**Level progression.** As the campus climate rises (see [School Levels](School-Levels))
+her ringleader energy carries straight over — she's game, loud about it, and the
+one daring everyone else on, without much hang-up.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lin-Kato/HS2ChaF_20240813203155754_Lin%20Kato_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lin-Kato/HS2ChaF_20240813203155754_Lin%20Kato_SuIT.png" alt="Lin Kato" width="480"></a>

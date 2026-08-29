@@ -11,6 +11,19 @@ Hatano Miwa is a student in class 3A.
 - Bust–waist–hips: 73–63–87 cm
 - Waist-to-hips: 0.725
 
+## Personality
+
+Playful, cheerful, and easygoing. Hatano is up for whatever's happening — indoor
+"camping," trying on new outfits — and reacts with bright enthusiasm
+("Awesome!"). She moves with the group's mood rather than steering it.
+
+*Not to be confused with [Miwa Igarashi](Miwa-Igarashi) — different student,
+shared first name.*
+
+**Level progression.** Her cheerful go-with-it streak means she tends to move
+with the campus climate (see [School Levels](School-Levels)) rather than resist
+or lead it. *(Characterisation is currently based on limited in-game material.)*
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Hatano-Miwa/HS2ChaF_20240813204323213_Hatano%20Miwa_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Hatano-Miwa/HS2ChaF_20240813204323213_Hatano%20Miwa_SuIT.png" alt="Hatano Miwa" width="480"></a>

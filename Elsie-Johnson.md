@@ -13,6 +13,19 @@ Elsie Johnson is a student in class 3A. She is in a relationship with
 - Waist-to-hips: 0.689
 - In a relationship with [Yuriko Oshima](Yuriko-Oshima)
 
+## Personality
+
+Gentle, modest, and kind. Elsie is soft-spoken and a little reserved about
+showing skin (she'll pick the less revealing option), and she's the warm, steady
+anchor in her relationship with [Yuriko Oshima](Yuriko-Oshima) — the one person
+Yuriko trusts and leans on. Where Yuriko is prickly and withdrawn, Elsie is
+patient and open.
+
+**Level progression.** Her modesty softens only gradually as the campus climate
+rises (see [School Levels](School-Levels)); she follows her own comfort rather
+than the crowd, and her role stays constant — the kind, grounding presence beside
+Yuriko. *(Direct in-game material for Elsie is currently limited.)*
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Elsie-Johnson/HS2ChaF_20240813204506525_Elsie%E3%83%BBJohnson_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Elsie-Johnson/HS2ChaF_20240813204506525_Elsie%E3%83%BBJohnson_SuIT.png" alt="Elsie Johnson" width="480"></a>

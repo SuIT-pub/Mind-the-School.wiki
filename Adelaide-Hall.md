@@ -12,6 +12,17 @@ Adelaide Hall works in the cafeteria as Kitchen Mother.
 - Waist-to-hips: 0.645
 - Works in the cafeteria as Kitchen Mother
 
+## Personality
+
+Warm and maternal at work, conservative at the table. Adelaide runs the cafeteria
+as the school's "Kitchen Mother" — friendly and helpful in her kitchen — but at
+the PTA she's a socially conservative voice who objects to anything risqué before
+(grudgingly) agreeing to let it come to a vote.
+
+**Level progression.** As the campus climate rises (see [School Levels](School-Levels))
+her maternal warmth stays; her conservatism is worn down slowly and against her
+first instinct.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Adelaide-Hall/HS2ChaF_20240813195826804_Adelaide%20Hall_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Adelaide-Hall/HS2ChaF_20240813195826804_Adelaide%20Hall_SuIT.png" alt="Adelaide Hall" width="480"></a>

@@ -15,6 +15,19 @@ Seraphina Clark is a student in class 3A. She is the twin sister of
 - More active and open than her sister
 - A bit of a jokester
 
+## Personality
+
+The more forward of the Clark twins — active, socially confident, and a bit of
+a jokester. Seraphina is somewhat precocious, usually a step ahead of her sister
+[Luna](Luna-Clark) and of the class in general, quick with a teasing joke that
+lands near the line.
+
+**Level progression.** Even at the lowest levels she reads as more open and
+curious than her peers — but "open" is not "explicit": at level 1 she's still
+fundamentally prudish and innocent, just less shy about it. She tends to reach
+each new stage of the campus climate (see [School Levels](School-Levels))
+slightly early, pulling the more hesitant Luna along after her.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Seraphina-Clark/HS2ChaF_20240813204537814_Seraphina%20Clark_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Seraphina-Clark/HS2ChaF_20240813204537814_Seraphina%20Clark_SuIT.png" alt="Seraphina Clark" width="480"></a>

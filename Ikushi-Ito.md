@@ -11,6 +11,18 @@ Ikushi Ito is a student in class 3A.
 - Bust–waist–hips: 82–62–92 cm
 - Waist-to-hips: 0.678
 
+## Personality
+
+Shy but game. Ikushi is bashful about intimate questions yet fundamentally
+honest, and she caves to peer pressure only to own it a moment later ("Fine,
+I'll do it!"). Stoic about small hurts ("No, I'm fine"), quietly curious, and
+openly a little smitten with the Headmaster.
+
+**Level progression.** At low levels her shyness fights her curiosity and the
+group usually has to talk her into things. As the campus climate rises (see
+[School Levels](School-Levels)) the hesitation thins and she goes along more
+freely — still more follower than instigator.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ikushi-Ito/HS2ChaF_20240813203129454_Ikushi%20Ito_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ikushi-Ito/HS2ChaF_20240813203129454_Ikushi%20Ito_SuIT.png" alt="Ikushi Ito" width="480"></a>

@@ -13,6 +13,19 @@ Easkey Tanaka is a student in class 3A. She is in a relationship with
 - Waist-to-hips: 0.689
 - In a relationship with [Sakura Mori](Sakura-Mori)
 
+## Personality
+
+Shy, gentle, and easily flustered — Easkey stammers when she's put on the spot
+and would rather not be noticed. She's frank about disliking schoolwork ("why do
+I need to learn this anyway?") and isn't especially driven academically. She's
+in a steady relationship with [Sakura Mori](Sakura-Mori), who tends to be the
+more capable, grounded half of the pair.
+
+**Level progression.** At low levels her shyness reads as modesty — she wants
+people to knock, embarrasses easily. As the campus climate rises (see
+[School Levels](School-Levels)) she loosens up in Sakura's company, but stays one
+of the softer, more retiring girls rather than a bold one.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/HS2ChaF_20240813204148046_Easkey%20Tanaka_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/HS2ChaF_20240813204148046_Easkey%20Tanaka_SuIT.png" alt="Easkey Tanaka" width="480"></a>

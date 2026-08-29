@@ -11,6 +11,28 @@ Aona Komuro is a student in class 3A.
 - Bust–waist–hips: 89–74–98 cm
 - Waist-to-hips: 0.756
 
+## Personality
+
+Loud, brash, and hungry for attention. Aona needs to be the center of the
+room and works for it — through boasting, teasing, or sheer volume. She
+competes at everything, over-shares constantly, and can't give a short answer
+when a long story will hold the floor longer. Under the bravado she's more
+fragile than she lets on — and specifically insecure about her own body. Her
+very large chest causes her real back pain and embarrassment; early on she'd
+rather cover up than show off, and she's quietly grateful to anyone who treats
+the problem with care. Her cruelty toward [Miwa Igarashi](Miwa-Igarashi) over
+*small* breasts is that same insecurity turned outward — two girls unhappy with
+their chests, lashing in opposite directions.
+
+**Level progression.** At low levels her craving for attention is purely
+social, and it has a mean edge — early in the game it surfaces as cruelty, most
+notably teasing [Miwa Igarashi](Miwa-Igarashi) over her small chest (a conflict
+that should be resolved by roughly level 3–4). As the campus climate rises (see
+[School Levels](School-Levels)), that same need for eyes reroutes into
+sexuality: she becomes the first to volunteer, the one who wants to be watched,
+and by the higher levels a full exhibitionist. The engine — loud, competitive,
+insecure — never changes; only where she points it does.
+
 ## Portrait
 
 | Aona Komuro 1 | Aona Komuro 2 |

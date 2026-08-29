@@ -14,6 +14,22 @@ Yuriko Oshima is a student in class 3A. She is in a relationship with
 - In a relationship with [Elsie Johnson](Elsie-Johnson)
 - Mostly a loner, with slight depressive tendencies
 
+## Personality
+
+Mostly a loner — guarded, with a slight depressive, withdrawn streak. Early in
+the game Yuriko is the reluctant holdout on anything sexual: prickly, easily
+embarrassed, convinced the whole subject is unnecessary and uncomfortable. Her
+relationship with [Elsie Johnson](Elsie-Johnson) is her one warm, open anchor;
+with everyone else she keeps her distance.
+
+**Level progression.** At low levels she's the most closed-off and resistant of
+the class, defensive whenever the topic comes up. She thaws slowly. At higher
+levels (see [School Levels](School-Levels)) she becomes casual and
+matter-of-fact about sex — but flatly, dryly, unbothered rather than
+enthusiastic. She never turns bubbly: the deadpan is the same loner affect it
+always was, just no longer on the defensive. Graphic candour landing in that
+bored monotone is the whole effect.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/HS2ChaF_20240813204119980_Yuriko%20Oshima_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/HS2ChaF_20240813204119980_Yuriko%20Oshima_SuIT.png" alt="Yuriko Oshima" width="480"></a>
