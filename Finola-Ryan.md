@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Finola Ryan
 
+| [<kbd>← Chloe Garcia</kbd>](Chloe-Garcia) | [<kbd>All characters</kbd>](Characters) | [<kbd>Lily Anderson →</kbd>](Lily-Anderson) |
+|:---|:---:|---:|
+
 **Teacher**
 
 Finola Ryan teaches English and Geography.
@@ -79,3 +82,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Finola |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Finola-Ryan/outfits/HS2CoordeF_20231222145829071.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Finola-Ryan/outfits/HS2CoordeF_20231222145829071.png" alt="Finola Ryan — Finola" width="160"></a> |
+
+| [<kbd>← Chloe Garcia</kbd>](Chloe-Garcia) | [<kbd>All characters</kbd>](Characters) | [<kbd>Lily Anderson →</kbd>](Lily-Anderson) |
+|:---|:---:|---:|

@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Parents](Characters#parents) › Adelaide Hall
 
+| [<kbd>← Linh Nguyen</kbd>](Linh-Nguyen) | [<kbd>All characters</kbd>](Characters) | [<kbd>Nubia Davis →</kbd>](Nubia-Davis) |
+|:---|:---:|---:|
+
 **Parent · Kitchen Mother**
 
 Adelaide Hall works in the cafeteria as Kitchen Mother.
@@ -84,3 +87,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bathwear 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Adelaide-Hall/outfits/HS2CoordeF_20240812154554503.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Adelaide-Hall/outfits/HS2CoordeF_20240812154554503.png" alt="Adelaide Hall — Bathwear 01" width="160"></a> |
+
+| [<kbd>← Linh Nguyen</kbd>](Linh-Nguyen) | [<kbd>All characters</kbd>](Characters) | [<kbd>Nubia Davis →</kbd>](Nubia-Davis) |
+|:---|:---:|---:|

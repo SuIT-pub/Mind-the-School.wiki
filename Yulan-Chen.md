@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Yulan Chen
 
+| [<kbd>← Lily Anderson</kbd>](Lily-Anderson) | [<kbd>All characters</kbd>](Characters) | [<kbd>Zoe Parker →</kbd>](Zoe-Parker) |
+|:---|:---:|---:|
+
 **Teacher**
 
 Yulan Chen teaches History and Politics.
@@ -74,3 +77,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Party 01 | Party 02 |
 |:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yulan-Chen/outfits/HS2CoordeF_20260217192950437.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yulan-Chen/outfits/HS2CoordeF_20260217192950437.png" alt="Yulan Chen — Party 01" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yulan-Chen/outfits/HS2CoordeF_20260217193025881.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yulan-Chen/outfits/HS2CoordeF_20260217193025881.png" alt="Yulan Chen — Party 02" width="160"></a> |
+
+| [<kbd>← Lily Anderson</kbd>](Lily-Anderson) | [<kbd>All characters</kbd>](Characters) | [<kbd>Zoe Parker →</kbd>](Zoe-Parker) |
+|:---|:---:|---:|

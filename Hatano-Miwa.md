@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Hatano Miwa
 
+| [<kbd>← Seraphina Clark</kbd>](Seraphina-Clark) | [<kbd>All characters</kbd>](Characters) | [<kbd>Ikushi Ito →</kbd>](Ikushi-Ito) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Hatano Miwa is a student in class 3A.
@@ -72,3 +75,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Casual 1 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Hatano-Miwa/outfits/HS2CoordeF_20240729105630300.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Hatano-Miwa/outfits/HS2CoordeF_20240729105630300.png" alt="Hatano Miwa — Casual 1" width="160"></a> |
+
+| [<kbd>← Seraphina Clark</kbd>](Seraphina-Clark) | [<kbd>All characters</kbd>](Characters) | [<kbd>Ikushi Ito →</kbd>](Ikushi-Ito) |
+|:---|:---:|---:|

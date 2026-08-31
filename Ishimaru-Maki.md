@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Ishimaru Maki
 
+| [<kbd>← Ikushi Ito</kbd>](Ikushi-Ito) | [<kbd>All characters</kbd>](Characters) | [<kbd>Kokoro Nakamura →</kbd>](Kokoro-Nakamura) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Ishimaru Maki is a student in class 3A.
@@ -72,3 +75,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Pajama 09 | Pajama 10 |
 |:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ishimaru-Maki/outfits/HS2CoordeF_20250617171701880.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ishimaru-Maki/outfits/HS2CoordeF_20250617171701880.png" alt="Ishimaru Maki — Pajama 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ishimaru-Maki/outfits/HS2CoordeF_20250617171714770.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ishimaru-Maki/outfits/HS2CoordeF_20250617171714770.png" alt="Ishimaru Maki — Pajama 10" width="160"></a> |
+
+| [<kbd>← Ikushi Ito</kbd>](Ikushi-Ito) | [<kbd>All characters</kbd>](Characters) | [<kbd>Kokoro Nakamura →</kbd>](Kokoro-Nakamura) |
+|:---|:---:|---:|

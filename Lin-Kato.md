@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Lin Kato
 
+| [<kbd>← Kokoro Nakamura</kbd>](Kokoro-Nakamura) | [<kbd>All characters</kbd>](Characters) | [<kbd>Miwa Igarashi →</kbd>](Miwa-Igarashi) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Lin Kato is a student in class 3A.
@@ -79,3 +82,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Dessous 01 | Lin Kato |
 |:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lin-Kato/outfits/HS2CoordeF_20250124171414008.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lin-Kato/outfits/HS2CoordeF_20250124171414008.png" alt="Lin Kato — Dessous 01" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lin-Kato/outfits/HS2CoordeF_20231231103833163.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lin-Kato/outfits/HS2CoordeF_20231231103833163.png" alt="Lin Kato — Lin Kato" width="160"></a> |
+
+| [<kbd>← Kokoro Nakamura</kbd>](Kokoro-Nakamura) | [<kbd>All characters</kbd>](Characters) | [<kbd>Miwa Igarashi →</kbd>](Miwa-Igarashi) |
+|:---|:---:|---:|

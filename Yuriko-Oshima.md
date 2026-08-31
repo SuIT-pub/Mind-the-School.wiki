@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Yuriko Oshima
 
+| [<kbd>← Soyoon Yamamoto</kbd>](Soyoon-Yamamoto) | [<kbd>All characters</kbd>](Characters) | [<kbd>Chloe Garcia →</kbd>](Chloe-Garcia) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Yuriko Oshima is a student in class 3A. She is in a relationship with
@@ -69,3 +72,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Level 08 | Level 09 | Level 10 |
 |:---:|:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/outfits/HS2CoordeF_20240814173833353.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/outfits/HS2CoordeF_20240814173833353.png" alt="Yuriko Oshima — Level 08" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/outfits/HS2CoordeF_20240814174123096.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/outfits/HS2CoordeF_20240814174123096.png" alt="Yuriko Oshima — Level 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/outfits/HS2CoordeF_20240814174201475.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuriko-Oshima/outfits/HS2CoordeF_20240814174201475.png" alt="Yuriko Oshima — Level 10" width="160"></a> |
+
+| [<kbd>← Soyoon Yamamoto</kbd>](Soyoon-Yamamoto) | [<kbd>All characters</kbd>](Characters) | [<kbd>Chloe Garcia →</kbd>](Chloe-Garcia) |
+|:---|:---:|---:|

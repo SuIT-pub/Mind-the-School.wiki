@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Lily Anderson
 
+| [<kbd>← Finola Ryan</kbd>](Finola-Ryan) | [<kbd>All characters</kbd>](Characters) | [<kbd>Yulan Chen →</kbd>](Yulan-Chen) |
+|:---|:---:|---:|
+
 **Teacher**
 
 Lily Anderson teaches Math and Sciences.
@@ -73,3 +76,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bathwear 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lily-Anderson/outfits/HS2CoordeF_20240812162858555.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Lily-Anderson/outfits/HS2CoordeF_20240812162858555.png" alt="Lily Anderson — Bathwear 01" width="160"></a> |
+
+| [<kbd>← Finola Ryan</kbd>](Finola-Ryan) | [<kbd>All characters</kbd>](Characters) | [<kbd>Yulan Chen →</kbd>](Yulan-Chen) |
+|:---|:---:|---:|

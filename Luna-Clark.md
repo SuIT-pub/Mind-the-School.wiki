@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Luna Clark
 
+| [<kbd>← Gloria Goto</kbd>](Gloria-Goto) | [<kbd>All characters</kbd>](Characters) | [<kbd>Seraphina Clark →</kbd>](Seraphina-Clark) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Luna Clark is a student in class 3A. She is the twin sister of
@@ -103,3 +106,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Christmas 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Luna-Clark/outfits/HS2CoordeF_20260213121358334.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Luna-Clark/outfits/HS2CoordeF_20260213121358334.png" alt="Luna Clark — Christmas 01" width="160"></a> |
+
+| [<kbd>← Gloria Goto</kbd>](Gloria-Goto) | [<kbd>All characters</kbd>](Characters) | [<kbd>Seraphina Clark →</kbd>](Seraphina-Clark) |
+|:---|:---:|---:|

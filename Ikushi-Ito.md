@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Ikushi Ito
 
+| [<kbd>← Hatano Miwa</kbd>](Hatano-Miwa) | [<kbd>All characters</kbd>](Characters) | [<kbd>Ishimaru Maki →</kbd>](Ishimaru-Maki) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Ikushi Ito is a student in class 3A.
@@ -79,3 +82,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Party 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ikushi-Ito/outfits/HS2CoordeF_20251028174709200.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Ikushi-Ito/outfits/HS2CoordeF_20251028174709200.png" alt="Ikushi Ito — Party 01" width="160"></a> |
+
+| [<kbd>← Hatano Miwa</kbd>](Hatano-Miwa) | [<kbd>All characters</kbd>](Characters) | [<kbd>Ishimaru Maki →</kbd>](Ishimaru-Maki) |
+|:---|:---:|---:|

@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Seraphina Clark
 
+| [<kbd>← Luna Clark</kbd>](Luna-Clark) | [<kbd>All characters</kbd>](Characters) | [<kbd>Hatano Miwa →</kbd>](Hatano-Miwa) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Seraphina Clark is a student in class 3A. She is the twin sister of
@@ -77,3 +80,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Casual 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Seraphina-Clark/outfits/HS2CoordeF_20240729104818521.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Seraphina-Clark/outfits/HS2CoordeF_20240729104818521.png" alt="Seraphina Clark — Casual 01" width="160"></a> |
+
+| [<kbd>← Luna Clark</kbd>](Luna-Clark) | [<kbd>All characters</kbd>](Characters) | [<kbd>Hatano Miwa →</kbd>](Hatano-Miwa) |
+|:---|:---:|---:|

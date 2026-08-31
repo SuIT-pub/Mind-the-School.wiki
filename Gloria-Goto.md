@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Gloria Goto
 
+| [<kbd>← Elsie Johnson</kbd>](Elsie-Johnson) | [<kbd>All characters</kbd>](Characters) | [<kbd>Luna Clark →</kbd>](Luna-Clark) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Gloria Goto is a student in class 3A.
@@ -81,3 +84,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Gloria |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/outfits/HS2CoordeF_20231222144747324.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/outfits/HS2CoordeF_20231222144747324.png" alt="Gloria Goto — Gloria" width="160"></a> |
+
+| [<kbd>← Elsie Johnson</kbd>](Elsie-Johnson) | [<kbd>All characters</kbd>](Characters) | [<kbd>Luna Clark →</kbd>](Luna-Clark) |
+|:---|:---:|---:|

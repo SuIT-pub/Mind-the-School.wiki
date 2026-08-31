@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Parents](Characters#parents) › Nubia Davis
 
+| [<kbd>← Adelaide Hall</kbd>](Adelaide-Hall) | [<kbd>All characters</kbd>](Characters) | [<kbd>Yuki Yamamoto →</kbd>](Yuki-Yamamoto) |
+|:---|:---:|---:|
+
 **Parent**
 
 Nubia Davis is a parent character.
@@ -68,3 +71,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bathwear 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Nubia-Davis/outfits/HS2CoordeF_20240812154728230.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Nubia-Davis/outfits/HS2CoordeF_20240812154728230.png" alt="Nubia Davis — Bathwear 01" width="160"></a> |
+
+| [<kbd>← Adelaide Hall</kbd>](Adelaide-Hall) | [<kbd>All characters</kbd>](Characters) | [<kbd>Yuki Yamamoto →</kbd>](Yuki-Yamamoto) |
+|:---|:---:|---:|

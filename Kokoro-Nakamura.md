@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Kokoro Nakamura
 
+| [<kbd>← Ishimaru Maki</kbd>](Ishimaru-Maki) | [<kbd>All characters</kbd>](Characters) | [<kbd>Lin Kato →</kbd>](Lin-Kato) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Kokoro Nakamura is a student in class 3A.
@@ -64,3 +67,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Level 08 | Level 09 | Level 10 |
 |:---:|:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/outfits/HS2CoordeF_20240925192723558.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/outfits/HS2CoordeF_20240925192723558.png" alt="Kokoro Nakamura — Level 08" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/outfits/HS2CoordeF_20240925192748973.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/outfits/HS2CoordeF_20240925192748973.png" alt="Kokoro Nakamura — Level 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/outfits/HS2CoordeF_20240925192810150.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Kokoro-Nakamura/outfits/HS2CoordeF_20240925192810150.png" alt="Kokoro Nakamura — Level 10" width="160"></a> |
+
+| [<kbd>← Ishimaru Maki</kbd>](Ishimaru-Maki) | [<kbd>All characters</kbd>](Characters) | [<kbd>Lin Kato →</kbd>](Lin-Kato) |
+|:---|:---:|---:|

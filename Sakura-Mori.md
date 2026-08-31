@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Sakura Mori
 
+| [<kbd>← Miwa Igarashi</kbd>](Miwa-Igarashi) | [<kbd>All characters</kbd>](Characters) | [<kbd>Soyoon Yamamoto →</kbd>](Soyoon-Yamamoto) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Sakura Mori is a student in class 3A. She is in a relationship with
@@ -78,3 +81,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Level 10 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Sakura-Mori/outfits/HS2CoordeF_20241204152735671.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Sakura-Mori/outfits/HS2CoordeF_20241204152735671.png" alt="Sakura Mori — Level 10" width="160"></a> |
+
+| [<kbd>← Miwa Igarashi</kbd>](Miwa-Igarashi) | [<kbd>All characters</kbd>](Characters) | [<kbd>Soyoon Yamamoto →</kbd>](Soyoon-Yamamoto) |
+|:---|:---:|---:|

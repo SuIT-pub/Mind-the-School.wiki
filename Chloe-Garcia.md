@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Chloe Garcia
 
+| [<kbd>← Yuriko Oshima</kbd>](Yuriko-Oshima) | [<kbd>All characters</kbd>](Characters) | [<kbd>Finola Ryan →</kbd>](Finola-Ryan) |
+|:---|:---:|---:|
+
 **Teacher**
 
 Chloe Garcia teaches Art and Music.
@@ -76,3 +79,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bathwear 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Chloe-Garcia/outfits/HS2CoordeF_20240812162448210.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Chloe-Garcia/outfits/HS2CoordeF_20240812162448210.png" alt="Chloe Garcia — Bathwear 01" width="160"></a> |
+
+| [<kbd>← Yuriko Oshima</kbd>](Yuriko-Oshima) | [<kbd>All characters</kbd>](Characters) | [<kbd>Finola Ryan →</kbd>](Finola-Ryan) |
+|:---|:---:|---:|

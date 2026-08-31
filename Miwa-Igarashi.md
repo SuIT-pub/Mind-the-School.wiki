@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Miwa Igarashi
 
+| [<kbd>← Lin Kato</kbd>](Lin-Kato) | [<kbd>All characters</kbd>](Characters) | [<kbd>Sakura Mori →</kbd>](Sakura-Mori) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Miwa Igarashi is a student in class 3A. She likes dancing.
@@ -92,3 +95,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bunny 1 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Miwa-Igarashi/outfits/HS2CoordeF_20240729105405791.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Miwa-Igarashi/outfits/HS2CoordeF_20240729105405791.png" alt="Miwa Igarashi — Bunny 1" width="160"></a> |
+
+| [<kbd>← Lin Kato</kbd>](Lin-Kato) | [<kbd>All characters</kbd>](Characters) | [<kbd>Sakura Mori →</kbd>](Sakura-Mori) |
+|:---|:---:|---:|

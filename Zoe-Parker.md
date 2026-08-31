@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Teachers](Characters#teachers) › Zoe Parker
 
+| [<kbd>← Yulan Chen</kbd>](Yulan-Chen) | [<kbd>All characters</kbd>](Characters) | [<kbd>Mark Benson →</kbd>](Headmaster) |
+|:---|:---:|---:|
+
 **Teacher**
 
 Zoe Parker teaches Physical Education and Health.
@@ -70,3 +73,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bathwear 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Zoe-Parker/outfits/HS2CoordeF_20240812160942349.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Zoe-Parker/outfits/HS2CoordeF_20240812160942349.png" alt="Zoe Parker — Bathwear 01" width="160"></a> |
+
+| [<kbd>← Yulan Chen</kbd>](Yulan-Chen) | [<kbd>All characters</kbd>](Characters) | [<kbd>Mark Benson →</kbd>](Headmaster) |
+|:---|:---:|---:|

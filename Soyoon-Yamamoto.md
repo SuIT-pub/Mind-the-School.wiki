@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Soyoon Yamamoto
 
+| [<kbd>← Sakura Mori</kbd>](Sakura-Mori) | [<kbd>All characters</kbd>](Characters) | [<kbd>Yuriko Oshima →</kbd>](Yuriko-Oshima) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Soyoon Yamamoto is a student in class 3A. She is the daughter of
@@ -63,3 +66,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Level 07 | Level 08 | Level 09 | Level 10 |
 |:---:|:---:|:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925193850933.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925193850933.png" alt="Soyoon Yamamoto — Level 07" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925194021874.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925194021874.png" alt="Soyoon Yamamoto — Level 08" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925194136551.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925194136551.png" alt="Soyoon Yamamoto — Level 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925194332908.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Soyoon-Yamamoto/outfits/HS2CoordeF_20240925194332908.png" alt="Soyoon Yamamoto — Level 10" width="160"></a> |
+
+| [<kbd>← Sakura Mori</kbd>](Sakura-Mori) | [<kbd>All characters</kbd>](Characters) | [<kbd>Yuriko Oshima →</kbd>](Yuriko-Oshima) |
+|:---|:---:|---:|

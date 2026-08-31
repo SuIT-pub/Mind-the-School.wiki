@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Staff](Characters#staff) › Linh Nguyen
 
+| [<kbd>← Emiko Langley</kbd>](Emiko-Langley) | [<kbd>All characters</kbd>](Characters) | [<kbd>Adelaide Hall →</kbd>](Adelaide-Hall) |
+|:---|:---:|---:|
+
 **Administrative staff · Nurse**
 
 Linh Nguyen is the nurse. She works at the hospital in the city.
@@ -61,3 +64,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Nurse 09 | Nurse 10 |
 |:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Linh-Nguyen/outfits/HS2CoordeF_20250817114537088.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Linh-Nguyen/outfits/HS2CoordeF_20250817114537088.png" alt="Linh Nguyen — Nurse 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Linh-Nguyen/outfits/HS2CoordeF_20250817114603633.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Linh-Nguyen/outfits/HS2CoordeF_20250817114603633.png" alt="Linh Nguyen — Nurse 10" width="160"></a> |
+
+| [<kbd>← Emiko Langley</kbd>](Emiko-Langley) | [<kbd>All characters</kbd>](Characters) | [<kbd>Adelaide Hall →</kbd>](Adelaide-Hall) |
+|:---|:---:|---:|

@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Aona Komuro
 
+| [<kbd>← Yuki Yamamoto</kbd>](Yuki-Yamamoto) | [<kbd>All characters</kbd>](Characters) | [<kbd>Easkey Tanaka →</kbd>](Easkey-Tanaka) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Aona Komuro is a student in class 3A.
@@ -77,3 +80,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Level 08 | Level 09 | Level 10 |
 |:---:|:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Aona-Komuro/outfits/HS2CoordeF_20240906163402555.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Aona-Komuro/outfits/HS2CoordeF_20240906163402555.png" alt="Aona Komuro — Level 08" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Aona-Komuro/outfits/HS2CoordeF_20240906161554490.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Aona-Komuro/outfits/HS2CoordeF_20240906161554490.png" alt="Aona Komuro — Level 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Aona-Komuro/outfits/HS2CoordeF_20240906161402591.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Aona-Komuro/outfits/HS2CoordeF_20240906161402591.png" alt="Aona Komuro — Level 10" width="160"></a> |
+
+| [<kbd>← Yuki Yamamoto</kbd>](Yuki-Yamamoto) | [<kbd>All characters</kbd>](Characters) | [<kbd>Easkey Tanaka →</kbd>](Easkey-Tanaka) |
+|:---|:---:|---:|

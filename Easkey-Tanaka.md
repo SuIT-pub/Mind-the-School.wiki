@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Class 3A](Characters#students) › Easkey Tanaka
 
+| [<kbd>← Aona Komuro</kbd>](Aona-Komuro) | [<kbd>All characters</kbd>](Characters) | [<kbd>Elsie Johnson →</kbd>](Elsie-Johnson) |
+|:---|:---:|---:|
+
 **Class 3A · Student**
 
 Easkey Tanaka is a student in class 3A. She is in a relationship with
@@ -64,3 +67,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Level 08 | Level 09 | Level 10 |
 |:---:|:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/outfits/HS2CoordeF_20240818125130543.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/outfits/HS2CoordeF_20240818125130543.png" alt="Easkey Tanaka — Level 08" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/outfits/HS2CoordeF_20240818125228052.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/outfits/HS2CoordeF_20240818125228052.png" alt="Easkey Tanaka — Level 09" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/outfits/HS2CoordeF_20240818125244124.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Easkey-Tanaka/outfits/HS2CoordeF_20240818125244124.png" alt="Easkey Tanaka — Level 10" width="160"></a> |
+
+| [<kbd>← Aona Komuro</kbd>](Aona-Komuro) | [<kbd>All characters</kbd>](Characters) | [<kbd>Elsie Johnson →</kbd>](Elsie-Johnson) |
+|:---|:---:|---:|

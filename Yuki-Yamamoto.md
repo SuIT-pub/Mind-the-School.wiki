@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Parents](Characters#parents) › Yuki Yamamoto
 
+| [<kbd>← Nubia Davis</kbd>](Nubia-Davis) | [<kbd>All characters</kbd>](Characters) | [<kbd>Aona Komuro →</kbd>](Aona-Komuro) |
+|:---|:---:|---:|
+
 **Parent**
 
 Yuki Yamamoto is a parent character and the mother of
@@ -67,3 +70,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bathwear 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuki-Yamamoto/outfits/HS2CoordeF_20240812155054009.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuki-Yamamoto/outfits/HS2CoordeF_20240812155054009.png" alt="Yuki Yamamoto — Bathwear 01" width="160"></a> |
+
+| [<kbd>← Nubia Davis</kbd>](Nubia-Davis) | [<kbd>All characters</kbd>](Characters) | [<kbd>Aona Komuro →</kbd>](Aona-Komuro) |
+|:---|:---:|---:|

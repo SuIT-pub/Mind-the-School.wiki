@@ -1,5 +1,8 @@
 [Home](Home) › [Characters](Characters) › [Staff](Characters#staff) › Emiko Langley
 
+| [<kbd>← Mark Benson</kbd>](Headmaster) | [<kbd>All characters</kbd>](Characters) | [<kbd>Linh Nguyen →</kbd>](Linh-Nguyen) |
+|:---|:---:|---:|
+
 **Administrative staff · Secretary**
 
 Emiko Langley is the school secretary.
@@ -81,3 +84,6 @@ Names come from the Honey Select 2 coordinate card. Click an image to open the o
 | Bunny 01 |
 |:---:|
 | <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Emiko-Langley/outfits/HS2CoordeF_20260316143430332.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Emiko-Langley/outfits/HS2CoordeF_20260316143430332.png" alt="Emiko Langley — Bunny 01" width="160"></a> |
+
+| [<kbd>← Mark Benson</kbd>](Headmaster) | [<kbd>All characters</kbd>](Characters) | [<kbd>Linh Nguyen →</kbd>](Linh-Nguyen) |
+|:---|:---:|---:|
