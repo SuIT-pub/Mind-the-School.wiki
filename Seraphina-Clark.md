@@ -17,16 +17,38 @@ Seraphina Clark is a student in class 3A. She is the twin sister of
 
 ## Personality
 
-The more forward of the Clark twins — active, socially confident, and a bit of
-a jokester. Seraphina is somewhat precocious, usually a step ahead of her sister
-[Luna](Luna-Clark) and of the class in general, quick with a teasing joke that
-lands near the line.
+The more forward of the Clark twins — active, socially confident, and a prankster
+at heart. Seraphina is somewhat precocious and quick with a teasing joke, and she's
+the loud, visible half of the chaos-and-pranks duo she forms with her twin
+[Luna](Luna-Clark): Seraphina fronts the mischief and takes the lead, while quiet
+Luna is often the one actually scheming behind her. She'll happily be the grinning
+face of a prank Luna cooked up.
 
 **Level progression.** Even at the lowest levels she reads as more open and
 curious than her peers — but "open" is not "explicit": at level 1 she's still
 fundamentally prudish and innocent, just less shy about it. She tends to reach
 each new stage of the campus climate (see [School Levels](School-Levels))
 slightly early, pulling the more hesitant Luna along after her.
+
+## Appearance
+
+Silver-white hair in a short bob with blunt bangs and small low tails, and
+black-framed glasses she wears at all times, even nude. Like her twin she has
+heterochromia in the same two colours — but mirror-swapped: Seraphina's right eye
+is green and her left is blue, where [Luna](Luna-Clark)'s are the other way round.
+The quickest way to tell the twins apart is the glasses — Seraphina's are black,
+Luna's red. She's very petite and short like her sister, but curvy, with a full
+bust and wide hips that stand out on her small frame.
+
+**Uniform across the levels.** Fitting the bolder, more open twin, Seraphina wears
+the uniform more daringly than the cardigan-wrapped Luna. At level 1 it's a white
+blouse with red button trim and a plaid pleated skirt — neat but with a bit of
+flair; by level 5 the blouse is knotted up at the midriff and open at the chest,
+casual and forward; by level 7 it's sheer over bare skin, skirt and all; by level
+10 barely-there mesh over a tiny belted plaid micro-skirt. Both twins end up bare
+at the top end; the contrast with [Luna](Luna-Clark) is one of attitude — Seraphina
+is bolder and more forward from the outset, where Luna starts buttoned-up and
+bookish — rather than of how much they ultimately cover.
 
 ## Portrait
 

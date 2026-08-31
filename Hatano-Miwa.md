@@ -11,18 +11,39 @@ Hatano Miwa is a student in class 3A.
 - Bust–waist–hips: 73–63–87 cm
 - Waist-to-hips: 0.725
 
+## Appearance
+
+Petite and youthful, with long brown hair worn in high twin-tails and a straight
+fringe — a cute, trend-conscious look. Fair skin, blue eyes, and a slim, small
+frame with a modest bust. Minimal makeup, no standing jewellery.
+
+**Uniform across the levels.** Fitting her fashionista streak, Hatano is the one
+who *styles* the uniform rather than just wearing or shedding it — most visibly
+with slouchy white leg-warmers she keeps on at every level (a trendy kogal touch),
+plus belts and layered pieces. At level 1 it's a neat white blouse and plaid
+pleated mini with the leg-warmers; by level 5 she's added a cropped long-sleeve
+turtleneck shrug over a bandeau, midriff bare; by level 10 it's a pale-blue strap
+harness over a tiny belted denim micro-skirt. Where a plainer girl just wears less,
+Hatano keeps assembling a *look* — accessorised and put-together even at the
+extremes.
+
 ## Personality
 
-Playful, cheerful, and easygoing. Hatano is up for whatever's happening — indoor
-"camping," trying on new outfits — and reacts with bright enthusiasm
-("Awesome!"). She moves with the group's mood rather than steering it.
+A fashionista through and through — Hatano loves shopping, turns up in fancy,
+on-trend outfits, and carries a real gal (gyaru) attitude. She's vain and more
+than a little arrogant about it: she's sure she has the best taste in the room and
+isn't shy about looking down on anyone who can't keep up, quick with a catty remark
+about a bad outfit. Hers is loud, in-your-face superiority rather than cold snobbery
+(that's [Soyoon Yamamoto](Soyoon-Yamamoto)) — she's still sociable and high-energy,
+just convinced she's a cut above on style.
 
 *Not to be confused with [Miwa Igarashi](Miwa-Igarashi) — different student,
 shared first name.*
 
-**Level progression.** Her cheerful go-with-it streak means she tends to move
-with the campus climate (see [School Levels](School-Levels)) rather than resist
-or lead it. *(Characterisation is currently based on limited in-game material.)*
+**Level progression.** Her love of dressing up and showing off her style makes
+her an early adopter of each new look as the campus climate rises (see
+[School Levels](School-Levels)) — she'll wear the trend before the shyer girls
+dare to.
 
 ## Portrait
 

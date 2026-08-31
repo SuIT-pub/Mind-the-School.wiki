@@ -14,13 +14,31 @@ Yuriko Oshima is a student in class 3A. She is in a relationship with
 - In a relationship with [Elsie Johnson](Elsie-Johnson)
 - Mostly a loner, with slight depressive tendencies
 
+## Appearance
+
+Soft, tousled dark-brown hair in a chin-length wavy bob with side-swept bangs, dark
+eyes, and a small beauty mark just under one eye. Fair skin and a slim, petite,
+softly curved figure with a moderate bust. Her constant accessory is a red scarf,
+looped at her neck even as everything else changes.
+
+**Uniform across the levels.** Yuriko stays more covered and layered than most, and
+the red scarf never leaves — a little security-blanket of a signature that suits her
+guarded, withdrawn streak. At level 1 she's among the most covered in class: a fully
+buttoned white blouse, the red scarf, and a plaid pleated skirt; by level 5 a
+zipped red crop vest over a sports bra with a plaid micro-skirt; at level 7 an open
+white cardigan over a lace bra; by level 10 the cardigan hangs open over bare skin
+with just the scarf and a plaid micro-skirt. Even stripped down she keeps something
+wrapped around her — the scarf stays.
+
 ## Personality
 
 Mostly a loner — guarded, with a slight depressive, withdrawn streak. Early in
 the game Yuriko is the reluctant holdout on anything sexual: prickly, easily
 embarrassed, convinced the whole subject is unnecessary and uncomfortable. Her
 relationship with [Elsie Johnson](Elsie-Johnson) is her one warm, open anchor;
-with everyone else she keeps her distance.
+with everyone else she keeps her distance. There's a real cynical, bitter edge to
+her, too — she finds most of her classmates shallow and says so, with a dry,
+sardonic contempt that holds people off as much as her shyness does.
 
 **Level progression.** At low levels she's the most closed-off and resistant of
 the class, defensive whenever the topic comes up. She thaws slowly. At higher

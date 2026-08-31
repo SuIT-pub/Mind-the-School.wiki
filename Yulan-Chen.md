@@ -12,6 +12,23 @@ Yulan Chen teaches History and Politics.
 - Waist-to-hips: 0.751
 - Subjects: History, Politics
 
+## Appearance
+
+Long black hair with a faint blue sheen, worn side-swept with a braid and dressed
+with a blue floral hair ornament and blue tassel pins. Pale blue-grey eyes, fair
+skin, and an elegant, mature hourglass — a full bust,
+slim waist, and long legs.
+
+**Signature look across the levels.** Yulan's whole wardrobe is the qipao
+(cheongsam) — mandarin collar, frog clasps, a high side slit, embroidered flat
+slippers — a refined, traditional look that fits the cultured History-and-Politics
+teacher. It's also where her guardedness shows: she stays the most covered and
+elegant the longest, and only sheds late. At level 1 it's a solid black qipao,
+opaque and formal; by level 5 a black-and-white floral one cut higher over a thong;
+at level 7 the dress turns to sheer red-trimmed fishnet over red lace lingerie; and
+by level 10 the fishnet qipao is worn over nothing at all. The silhouette never
+changes — always the cheongsam — only how much it conceals.
+
 ## Personality
 
 Precise, guarded, and rule-minded. Yulan asks the procedural question everyone

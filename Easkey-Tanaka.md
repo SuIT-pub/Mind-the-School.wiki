@@ -13,6 +13,23 @@ Easkey Tanaka is a student in class 3A. She is in a relationship with
 - Waist-to-hips: 0.689
 - In a relationship with [Sakura Mori](Sakura-Mori)
 
+## Appearance
+
+Coppery auburn-red hair, wavy and tousled, worn in a loose low side-tail with
+face-framing bangs. Her most distinctive feature is a heavy dusting of freckles
+across her nose, cheeks, and shoulders. Blue-green eyes, fair skin, and a soft,
+curvy figure — a full bust, a gently rounded tummy, and wide hips and thighs,
+softer and less toned than most of her classmates. Minimal makeup, no jewellery.
+
+**Uniform across the levels.** Easkey wears the sailor-style variant of the school
+uniform — a white middy top with a sailor collar and red neckerchief over the
+blue-and-red plaid pleated skirt. She keeps it plain and doesn't dress it up; what
+changes across the levels is only how much of it survives. At level 1 it's neat and
+fully covered; by level 5 the top has gone sheer over a white lace bra and the
+skirt shrunk to a micro; by level 10 it's reduced to the collar and tie draped over
+bare breasts, with plaid booty-shorts and a yellow belt below. Even stripped down
+there's no added flourish — the plainness suits her unassuming, shy streak.
+
 ## Personality
 
 Shy, gentle, and easily flustered — Easkey stammers when she's put on the spot

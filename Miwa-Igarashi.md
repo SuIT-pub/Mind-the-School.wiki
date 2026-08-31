@@ -12,6 +12,22 @@ Miwa Igarashi is a student in class 3A. She likes dancing.
 - Waist-to-hips: 0.739
 - Likes dancing
 
+## Appearance
+
+Brown hair worn up in a messy high bun with loose strands framing her face, dark
+brown eyes, and fair skin. Slim and lightly athletic — a dancer's build — with a
+small bust (the very thing [Aona Komuro](Aona-Komuro) teased her over) and slender
+hips. Her one constant accessory is a stack of colourful friendship bracelets on
+one wrist.
+
+**Uniform across the levels.** Miwa's styling is casual and cute-sporty, and the
+progression tracks her arc from self-conscious to self-possessed — she bares more
+as she grows into her own skin. At level 1 it's a neat white blouse and plaid
+pleated skirt; by level 4 the blouse is knotted up over a sparkly bralette, midriff
+out; level 6 crops it further over a bandeau; by level 10 it's a sheer fishnet
+off-shoulder top over a tiny lace-trimmed plaid micro-skirt. The colourful
+bracelets stay on the whole way — a little marker of her friend-group, dancer side.
+
 ## Personality
 
 Cheerful and expressive, with a real love of dancing that doubles as her main

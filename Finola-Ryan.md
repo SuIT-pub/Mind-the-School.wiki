@@ -2,7 +2,7 @@
 
 **Teacher**
 
-Finola Ryan teaches English and History.
+Finola Ryan teaches English and Geography.
 
 ## Description
 
@@ -10,7 +10,27 @@ Finola Ryan teaches English and History.
 - Bra size: 65DD (E)
 - Bust–waist–hips: 78–65–88 cm
 - Waist-to-hips: 0.745
-- Subjects: English, History
+- Subjects: English, Geography
+
+## Appearance
+
+Short auburn-red hair in a tousled chin-length bob with side-swept bangs, fair
+skin with a light scatter of freckles, and blue eyes. She wears a pair of pale-blue
+teardrop earrings at all times, even out of her clothes. Her figure is athletic and
+toned — a fit, defined midriff over a moderate-full bust and curvy hips — younger
+and sportier-looking than her role might suggest (she's only 28). Note she shares
+the red hair and freckles with student [Easkey Tanaka](Easkey-Tanaka), but wears
+hers in a much shorter bob and is far more toned.
+
+**Signature look across the levels.** As a teacher Finola wears her own clothes,
+and her taste runs bright, youthful, and casual rather than formal — a consistent
+yellow-and-blue palette with black lace-up boots she keeps at every level. At
+level 1 it's a yellow off-shoulder top and high-waisted blue jeans; by level 5 a
+yellow tank over low-rise jeans with lingerie peeking at the hip; by level 10 the
+top is tugged down off her chest above tiny denim booty-shorts with a heart-buckle
+belt. The blue earrings and the boots are the constants. It reads as an
+approachable, relatable-young-teacher look rather than a stuffy one — which fits
+how she visibly loosens up over time.
 
 ## Personality
 

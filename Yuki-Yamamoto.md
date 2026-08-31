@@ -23,6 +23,23 @@ the mother of [Soyoon Yamamoto](Soyoon-Yamamoto).
 **Level progression.** As the campus climate rises (see [School Levels](School-Levels))
 she's persuadable, following rather than resisting once the argument is made.
 
+## Appearance
+
+Long blue-black hair with a faint blue sheen, worn side-swept with a loose braid,
+and striking reddish-pink eyes. Very fair skin, and a
+slim, elegant hourglass — a moderate-full bust, narrow waist, and long legs. She's
+the mother of [Soyoon Yamamoto](Soyoon-Yamamoto), and shares her daughter's black
+hair and pale colouring in a longer, more mature form.
+
+**Signature look across the levels.** As a parent Yuki wears her own clothes in a
+consistently sleek, dark monochrome — black with white and grey accents, and the
+same tan knit trainers throughout. At level 1 it's sporty and covered: a black
+mock-neck crop with contrast white sleeves and black leggings; by level 5 a black
+cami crop and a slit black mini with a white belt; at level 7 a sheer mesh crop
+over a bra with the black mini; by level 10 a sheer bandeau and harness over a
+black slit skirt. The look stays composed and put-together — sleek and monochrome
+all the way up rather than playful or bright.
+
 ## Portrait
 
 <a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuki-Yamamoto/HS2ChaF_20240813195639355_Yuki%20Yamamoto_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Yuki-Yamamoto/HS2ChaF_20240813195639355_Yuki%20Yamamoto_SuIT.png" alt="Yuki Yamamoto" width="480"></a>

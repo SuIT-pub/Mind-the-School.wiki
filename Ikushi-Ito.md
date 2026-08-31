@@ -11,6 +11,21 @@ Ikushi Ito is a student in class 3A.
 - Bust–waist–hips: 82–62–92 cm
 - Waist-to-hips: 0.678
 
+## Appearance
+
+Silver-grey hair in a short bob with a fringe, and striking golden-amber eyes — an
+unusual, eye-catching combination. Fair skin, and a curvy figure with a notably
+full bust on an otherwise slim frame. Natural makeup, no standing jewellery.
+
+**Uniform across the levels.** Ikushi wears the standard uniform with a red neck
+accent as her recurring note — a neat red bow at the collar early on, a red plaid
+necktie later. At level 1 it's a tidy white blouse with the bow and a plaid pleated
+mini; by level 5 the blouse has gone sheer over a lilac lace bra with the tie
+loosened; by level 10 it's an underbust lace-up corset that leaves her chest bare,
+the plaid tie hanging between, with a choker and a micro skirt. Her look reads less
+*restyled* than *undone* — neat and buttoned when she's composed, progressively
+loosened from there.
+
 ## Personality
 
 Shy but game. Ikushi is bashful about intimate questions yet fundamentally

@@ -13,15 +13,34 @@ Soyoon Yamamoto is a student in class 3A. She is the daughter of
 - Waist-to-hips: 0.664
 - Daughter of [Yuki Yamamoto](Yuki-Yamamoto)
 
+## Appearance
+
+A sleek jet-black bob with blunt, straight bangs, pale blue-grey eyes, and very
+fair, almost porcelain skin. She's slender and willowy — long-legged with
+a moderate bust — one of the more elegant, model-like builds in the class.
+
+**Uniform across the levels.** Soyoon's styling leans soft and feminine. At level 1
+it's a blouse with flutter cap sleeves and a small red ribbon bow at the collar
+over a plaid pleated skirt — sweet and neat; by level 5 a ruched grey sweetheart
+bustier crop with a plaid mini; at level 7 a plunging halter top with a plaid
+apron-skirt and yellow belt; by level 10 an off-shoulder top pushed up over bare
+skin with a tiny belted plaid micro-skirt. The girlish, pretty touches — the
+ribbon, the flutter sleeves, the ruching — carry through as her flavour.
+
 ## Personality
 
-Enthusiastic but shy — Soyoon lights up at a fun idea ("that would be
-awesome!") but goes quiet and timid when the spotlight lands on her directly.
+A haughty, fashionable ice queen — cool, composed, and image-conscious, with a
+distinct air of looking down her nose at everyone. Soyoon carries herself with
+elegant, aloof poise, keeps most people at arm's length, and is hard to fluster or
+read; she cares about how she looks and quietly considers herself a cut above the
+rest. Where [Hatano Miwa](Hatano-Miwa)'s superiority is loud and style-obsessed,
+Soyoon's is cold and snobbish — quiet condescension, not catty commentary. The
+chill is partly a front, but she doesn't let it drop easily, or for just anyone.
 She's the daughter of [Yuki Yamamoto](Yuki-Yamamoto).
 
-**Level progression.** As the campus climate rises (see [School Levels](School-Levels))
-her enthusiasm surfaces more readily than her shyness.
-*(Characterisation is currently based on limited in-game material.)*
+**Level progression.** The cool, put-together exterior holds as the campus climate
+rises (see [School Levels](School-Levels)) — she stays composed and stylish rather
+than giddy or shy, letting the poise slip only rarely and on her own terms.
 
 ## Portrait
 

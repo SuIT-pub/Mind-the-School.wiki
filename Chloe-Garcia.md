@@ -12,17 +12,42 @@ Chloe Garcia teaches Art and Music.
 - Waist-to-hips: 0.675
 - Subjects: Art, Music
 
+## Appearance
+
+Medium-brown hair worn up in a high ponytail with loose strands framing her face,
+pale blue eyes, and fair skin over a slim, toned figure — a moderate bust and
+clearly defined abs. She's heavily tattooed, and the ink is pointedly on-theme for
+an Art and Music teacher: full blackwork sleeves down both forearms (with a
+scatter of butterflies on one), script lettering and small stars across her hip
+and stomach, and a large decorative piece running down her right leg built from
+musical motifs — a guitar, musical notes, a ribbon of sheet music — with florals
+and stars on the other leg. She keeps a black choker with a small pendant and
+dangling drop earrings on at all times, and paints her toenails dark.
+
+**Signature look across the levels.** Chloe dresses rocker-edgy in a consistent
+black-red-grey palette — leather, moto jackets, hardware. At level 1 she's covered
+but far from prim: a red-and-black biker jacket over a black top, black leather
+leggings, a chunky belt, and peep-toe buckle flats. By level 5 the jacket is
+cropped to a bolero over a bikini top and harness strap, midriff and ink on show;
+by level 10 the jacket hangs open over bare breasts above a tiny metallic pleated
+skirt strung with chains. The choker, the earrings, and the same buckle flats stay
+put the whole way up.
+
 ## Personality
 
-Propriety-minded and cautious, but reasonable. Chloe's first instinct on
-anything risqué is decorum and "what will the parents and community think" — she
-worries about appearances — but she's persuadable by a good argument and willing
-to give things a chance rather than simply obstruct. She teaches Art and Music.
+Creative, expressive, and quietly rebellious under a careful professional
+surface. The tattoos and the rocker wardrobe are the real Chloe — an artist
+through and through. In front of parents and colleagues, though, her first
+instinct is decorum and "what will the community think"; that caution is a
+professional reflex, the face an art-and-music teacher keeps up at a conservative
+school, not her true self. She's reasonable and quick to be won over by a good
+argument, because she's rarely as scandalised as she lets on.
 
-**Level progression.** At low levels she's one of the brakes on anything
-explicit. As the campus climate rises (see [School Levels](School-Levels)) that
-propriety erodes under the weight of the culture, though she's slower to let go
-of it than most.
+**Level progression.** At low levels she plays the propriety card and acts as one
+of the brakes on anything explicit — keeping up appearances. As the campus climate
+rises (see [School Levels](School-Levels)) she needs that front less and less, and
+her expressive, unbothered real self comes through faster than a genuinely
+conservative colleague's would. The mask drops; the artist stays.
 
 ## Portrait
 

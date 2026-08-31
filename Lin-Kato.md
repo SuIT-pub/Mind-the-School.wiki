@@ -11,6 +11,21 @@ Lin Kato is a student in class 3A.
 - Bust–waist–hips: 70–63–94 cm
 - Waist-to-hips: 0.663
 
+## Appearance
+
+Black hair with a faint blue sheen, worn in a high side ponytail with a swept
+fringe; bright green eyes and a scatter of freckles across her nose and cheeks.
+Fair skin and a slim, athletic figure — a toned midriff, a smaller bust, and
+curvy hips. Natural makeup, no standing jewellery.
+
+**Uniform across the levels.** Lin wears the uniform in a relaxed, casual-sporty
+way that matches her easygoing streak — nothing fussed over. At level 1 it's smart
+enough: a navy gold-button blazer over a white blouse and the plaid pleated skirt;
+by level 5 the blouse is knotted up at the midriff over a bra with the sleeves
+rolled, casual and undone; by level 10 a cropped open jacket over a tiny
+chain-trimmed plaid micro-skirt. She reads as the laid-back, throw-it-on type
+rather than someone curating a look.
+
 ## Personality
 
 Sociable, easygoing, and funny — Lin is the one who keeps the fun going. She

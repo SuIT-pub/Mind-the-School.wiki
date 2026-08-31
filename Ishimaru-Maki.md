@@ -11,6 +11,21 @@ Ishimaru Maki is a student in class 3A.
 - Bust–waist–hips: 75–68–91 cm
 - Waist-to-hips: 0.743
 
+## Appearance
+
+A sleek blue-black bob with blunt, straight bangs, dark eyes, and fair skin. She's
+one of the taller, leaner girls, with a slim build and a moderate bust. Natural
+makeup, no standing jewellery.
+
+**Uniform across the levels.** Ishimaru keeps white over-the-knee thigh-high socks
+on at every level as her consistent note, and her styling mixes preppy with a
+faintly edgy streak. At level 1 it's tidy and layered — a white blouse under a knit
+sleeveless sweater-vest with the plaid pleated skirt; by level 5 a sheer lace-up
+camisole over layered plaid-and-white skirting with a small chain detail; by level
+10 a fishnet off-shoulder mesh top baring her chest above a tiny asymmetric plaid
+micro-skirt. The fishnet-and-lace edge higher up suits the band-girl side of her —
+the guitarist, not just the wholesome type.
+
 ## Personality
 
 Enthusiastic, fun-loving, and a little clumsy. Ishimaru is a dedicated
