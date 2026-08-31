@@ -50,7 +50,7 @@ constant is detachment-as-lens.
 
 ## Portrait
 
-<a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/HS2ChaF_20240813203321835_Gloria%20Goto_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/HS2ChaF_20240813203321835_Gloria%20Goto_SuIT.png" alt="Gloria Goto" width="480"></a>
+<a href="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/HS2ChaF_20240813203321835_Gloria%20Goto_SuIT.png"><img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/characters/Gloria-Goto/HS2ChaF_20240813203321835_Gloria%20Goto_SuIT.preview.png" alt="Gloria Goto" width="480"></a>
 
 ## Outfits
 
