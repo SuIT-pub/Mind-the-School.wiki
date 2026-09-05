@@ -107,6 +107,10 @@ already installed `game/images/` tree or `game/.asset-version`. After cleaning, 
 
 ## Content guides
 
+- **[Lore](Lore)** — the world's *why*: the Headmaster's real agenda, the backers,
+  how the campus actually changes (the serum, hypnosis, the PTA), and the regional
+  inspector who opposes it. Read this before writing story content so your events
+  match canon — it marks what is settled versus deliberately open.
 - **[School Levels](School-Levels)** — what each school level (1–10) *means*:
   dress, talk, and behaviour on campus. Writer/artist bible. The number itself is
   the `"school"` character's level; gates and image tokens are in the system
@@ -144,6 +148,9 @@ The building blocks the content systems are made of:
 - **[Images](Images)** — how a path string becomes a file: patterns, placeholders,
   `$` fallbacks, PNG/WebP, mod prefixes, and which helper to call from events,
   screens and classes.
+- **[Journal Alerts](Journal-Alerts)** — unseen journal news (new teaser,
+  situation activated, …): topic registry, pending items, and the map highlight
+  icon. Other journal surfaces register their own topic.
 
 ## How the pieces fit together
 
@@ -154,8 +161,11 @@ The building blocks the content systems are made of:
 - **Unlockables** build on Situations to gate permanent unlocks behind a PTA vote.
 - **Pictograms** are descriptive preview marks on bars/unlockables.
 - **Events** are injected into building pools while a Situation is active.
+- **Journal alerts** flag unseen journal news (new teaser, situation activated, …)
+  and drive the map highlight icon; other journal pages can register their own
+  topic. See [Journal Alerts](Journal-Alerts).
 
-All four are registered inside the start/after-load *lifecycle wave*; mods queue
+All of these are registered inside the start/after-load *lifecycle wave*; mods queue
 their loader with `register_start_method(...)`. Image paths (thumbnails, teaser
 images, pictogram icons) are auto-redirected to the active mod's folder.
 
