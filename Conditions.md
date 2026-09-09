@@ -167,7 +167,9 @@ the constructor's own args: `StatCondition(OptionalOption(), corruption=20)`.
 ## 6. The condition catalog
 
 All constructors below are `Condition` subclasses. `*options` is always accepted
-last.
+last. Numeric arguments written as `"2"`, `"2+"`, `"3-7"`, `"1,3,5"` are **value
+ranges** — the shared number-pattern grammar is documented in
+[Value Ranges](Value-Ranges).
 
 ### Stats, levels & proficiency
 
@@ -328,8 +330,10 @@ public `is_fulfilled` · `type` → `find_by_type` ·
 `AND` · `OR` · `NOR` · `NOT(single)` · `XOR` (odd count).
 
 ### Comparison operators (Num/Key compare)
-`>` · `<` · `>=` · `<=` · `==` (and the string-suffix form on `MoneyCondition` /
-`LevelCondition`, e.g. `"1500+"`).
+`>` · `<` · `>=` · `<=` · `==` — a **separate argument** on `NumCompareCondition` /
+`KeyCompareCondition`. Not to be confused with the value-range suffix form (`"1500+"`,
+`"3-7"`) that stat/level/time checks parse — that grammar is documented in
+[Value Ranges](Value-Ranges).
 
 ### Time / timer keys
 `day` · `week` · `month` · `year` · `daytime` · `weekday` · `date` · `condition`
