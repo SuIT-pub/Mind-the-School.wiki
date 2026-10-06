@@ -64,6 +64,10 @@ $ set_current_map("school")        # back to the campus
 
 ## 1. How the pieces fit
 
+<img src="https://raw.githubusercontent.com/wiki/SuIT-pub/Mind-the-School/screenshots/map_overview.webp" alt="School map with the stats bar, situations and building pins" width="720">
+
+*The school map (`map_overview`): background from the current `Map`, stats/situations HUD, one pin per building. The red pin marks a building with an available event.*
+
 ```text
 map_manager ──get_current_map()──▶ Map  (key, background image, building keys)
                                     │
