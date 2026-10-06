@@ -348,53 +348,54 @@ Still open for the beach camp:
 
 ## 10. Engine: event flags
 
-**[Decided]** A global flag decides which events may run, for the camp first.
+**✅ Built**, documented in [Events §5](Events#event-flags). A global flag
+(`current_flag` in GameData) decides which events may run, for the camp first.
 Empty by default, which means every event may run.
 
 | Event has … | flag empty | flag = `camp` | flag = other key |
 |---|---|---|---|
-| no FlagCondition | ✅ | ❌ | ❌ |
+| no FlagCondition (auto `FlagCondition(None)`) | ✅ | ❌ | ❌ |
 | `FlagCondition("camp", exclusive=False)` | ✅ | ✅ | ❌ |
 | `FlagCondition("camp", exclusive=True)` | ❌ | ✅ | ❌ |
 | `FlagCondition("x")` (wildcard) | ✅ | ✅ | ✅ |
 
-**[Decided]** The flag system **replaces `IntroCondition`.** Today the intro gate
-is date-based and `Event.__init__` appends `IntroCondition(False)` unless
-`override_intro` is set. The mapping:
+How it was built:
 
-| today | with flags |
-|---|---|
-| automatic `IntroCondition(False)` | no FlagCondition |
-| `override_intro=True` | `FlagCondition("intro", exclusive=False)` |
-| `IntroCondition(True)` (intro only) | `FlagCondition("intro", exclusive=True)` |
+- Like the old `IntroCondition`, **every event carries a `FlagCondition`**. Without
+  one (searched recursively with `find_by_type`), `Event.__init__` appends
+  `FlagCondition(None)`. The check runs through the normal condition check.
+- **Fragments are exempt**; `EventSelect` and its options are not.
+- The flag **replaces `IntroCondition`**: intro events use `FlagCondition("intro")`,
+  `update_intro_flag()` sets and clears `"intro"` by date (start, `after_load`,
+  `new_day`). `override_intro` was removed.
+- Side effect, as intended: the shop delivery has no FlagCondition, so it waits during
+  the camp and arrives on the first morning after it.
 
-**[Proposal]**
+**[Decided]**
 
-- Do the check centrally in the event availability check (like the automatic
-  `IntroCondition` today), not as a condition every event has to carry.
-- **Exempt fragments, `EventSelect` sub-storages and storage fallbacks.** The
-  decision already happened at the top level; otherwise camp composites lose
-  their fragments.
-- Old saves still in the intro need an `after_load` migration that sets the
-  `"intro"` flag; the tutorial check in `map_overview` uses `IntroCondition`
-  directly and has to move too.
-- `"*"` reads more clearly as a wildcard than `"x"` and can never collide with a
-  real key.
-- Side effect, already correct: the shop delivery has no FlagCondition, waits during
-  the camp, and arrives on the first morning after it.
+- Situation threshold/resolve scenes are called directly by `EventEffect` and bypass
+  the flag **on purpose**. They are held back either by the situation pause (§11) or
+  by conditions on the threshold/resolution itself.
+- The wildcard is `"x"`, the same wildcard the codebase already uses elsewhere.
 
 ---
 
 ## 11. Engine: situation pause & the camp situation
 
-**[Decided]** A general **pause** for situations, tied to the flags with the same
-table as `FlagCondition`. Unlike the error deactivation, a paused situation **stays
-registered**, but:
+**✅ Pause built** (independent of the flags for now), documented in
+[Building Situations §2](Building-Situations#pausing-a-situation). A paused
+situation **stays registered and `active`**, but:
 
-- its bars freeze,
-- its modifiers are off,
-- **[Proposal]** deadlines and measure durations stop, and the pending events queued
-  for `drain_situation_events` wait, so no threshold scene bursts into the camp.
+- its bars, thresholds and resolutions freeze,
+- its modifiers hibernate,
+- measure durations, cooldowns, grace timers and the deadline stop (timers move
+  forward by the paused time on resume),
+- its situation pools close; game-data effects stay set,
+- events already queued for `drain_situation_events` still run.
+
+**[Decided]** Next step: tie the pause to the flags with the same table as
+`FlagCondition`, so situations without a matching flag pause automatically while a
+flag is set.
 
 That allows a **camp situation** that only runs during the camp:
 
@@ -483,8 +484,8 @@ What has to exist before what. Engine first, then content.
 
 | # | Step | Needed for | Depends on |
 |---|------|------------|------------|
-| 1 | **Event flags + FlagCondition**, replacing `IntroCondition` | camp, situation pause | — |
-| 2 | **Situation pause** tied to flags | camp situation | 1 |
+| 1 | **Event flags + FlagCondition** ✅ built ([Events §5](Events#event-flags)) | camp, situation pause | — |
+| 2 | **Situation pause** ✅ built ([Building Situations](Building-Situations#pausing-a-situation)); tie to flags still open | camp situation | 1 |
 | 3 | **Map registry** ✅ built ([Maps](Maps)) | beach map | — |
 | 4 | **Kink menu** (registry, states, prompt screen, `kink_check`) | camp content with Yuki/Soyoon, Luna/Seraphina | — |
 | 5 | **"N available fragments" condition** | Type 1 flow | — |
