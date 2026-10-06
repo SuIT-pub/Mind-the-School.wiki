@@ -280,9 +280,14 @@ Event(3, "kiosk_snack_run",
 - **Directly called events bypass it.** An `EventEffect` with an event key or an `Event`
   object calls `event.call()` without checking conditions (situation threshold and
   resolve scenes). Only an `EventEffect` on an `EventStorage` goes through
-  availability. This is intended: to hold such a scene back during a flag, pause the
-  situation (planned, [Roadmap §11](Roadmap#11-engine-situation-pause--the-camp-situation))
-  or put a condition on the threshold/resolution itself.
+  availability. This is intended: a situation whose flag doesn't match pauses on its
+  own ([Situation flags](Building-Situations#situation-flags)), so its scenes don't
+  fire; otherwise put a condition on the threshold/resolution itself.
+- **Situation pool events** without their own FlagCondition get
+  `SituationFlagCondition(situation_key)` instead of `FlagCondition(None)`: they
+  follow their situation's flag.
+- **`set_current_flag()` also pauses/continues situations** to match the new flag
+  ([Situation flags](Building-Situations#situation-flags)).
 - **Wildcard `"x"`**, like elsewhere in the codebase.
 - **Helpers** (`helper.rpy`): `set_current_flag(key)` (`None` clears),
   `get_current_flag()`. One flag at a time; setting a new one replaces the old.
