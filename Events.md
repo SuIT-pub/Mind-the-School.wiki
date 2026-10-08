@@ -295,8 +295,10 @@ Event(3, "kiosk_snack_run",
 **The intro flag.** The intro is the first user of the system and replaces the old
 date-based `IntroCondition`. `update_intro_flag()` sets `"intro"` before 10 January 2023
 and clears it afterwards. It never touches another flag. It runs in `label start`
-(before `call intro`), in `after_load` (migrates old saves) and in `new_day` before the
-time events, so the first morning after the intro already runs without the flag.
+(before `call intro`), in `after_load` (migrates old saves) and at the top of
+`time_event_check`, so the first morning after the intro already runs without the flag.
+It sits in `time_event_check` and not in `new_day` because a day can also change in
+`new_daytime` (night → morning).
 Intro-only events use `FlagCondition("intro")`; `map_tutorial` uses
 `FlagCondition("intro", exclusive=False)` so it can run during the intro and afterwards.
 The parameter `override_intro` was removed.
