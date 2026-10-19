@@ -1,10 +1,10 @@
-> **Audience:** Developers who want to add content to *Mind the School* as a mod —
+> **Audience:** Developers who want to add content to _Mind the School_ as a mod —
 > events, situations, unlockables, pictograms, assets — without touching the base
 > game. This is a **quick start**: follow it top to bottom and you end up with a
 > working, enable-able mod.
 >
 > **Scope:** How a mod is structured, registered, activated, and how it hooks its
-> content into the game. The *content* systems have their own guides —
+> content into the game. The _content_ systems have their own guides —
 > [Events](Events), [Building Situations](Building-Situations),
 > [Building Unlockables](Building-Unlockables) — this page is the wrapper around them.
 
@@ -102,7 +102,7 @@ The [complete example](#a-complete-mod) at the bottom is a copy-paste starting p
 A mod is just `.rpy` files under `game/mods/<YourMod>/` that Ren'Py loads like any
 other script. Nothing is special about the code — a mod uses the **same** APIs as the
 base game (`Event`, `Situation`, `register_situations`, …). Two thin wrappers make it
-a *mod* rather than base content:
+a _mod_ rather than base content:
 
 - **`register_mod(...)`** — announces the mod so it shows up in the player's mod list
   and gets a folder path for its assets.
@@ -154,6 +154,12 @@ init -97 python:
     )
 ```
 
+**Names files** (`translations`) hold one `key;Name` per line. Blank lines and `#`
+lines are skipped, only the first `;` splits, and both halves are trimmed. Broken
+lines, duplicates and missing files are logged with file and line. Run
+`python tools/validate_names.py` to check every names file before shipping; it also
+flags names your mod replaces in the base game.
+
 `register_mod(key, name, version, path, **meta)` writes the mod into
 `persistent.modList`. A mod is registered **inactive by default**, and **bumping the
 `version` string resets it to inactive** (players re-enable after an update).
@@ -173,7 +179,9 @@ set_current_mod('mymod_key')
   mod's path (`mods/MyMod/`). Write **plain paths relative to your mod root** —
   `Pattern("main", "images/foo <step>.webp")` — never `mods/MyMod/...`.
 - **Active-state gating:** registration functions check `is_mod_active('mymod_key')`
-  and no-op while your mod is off. That is why disabled mods inject nothing.
+  and no-op while your mod is off. That is why disabled mods inject no content.
+  Only the registration is gated: your `define`s, screens and `init python` code
+  still run while the mod is off, so keep side effects inside registered content.
 
 Base scripts do the same with `set_current_mod('base')`; you just use your own key.
 
@@ -211,7 +219,7 @@ init 1 python:
 
 Queue **one loader label** into the start/after-load wave, and register whatever you
 like inside it after claiming the context. This one mechanism covers situations,
-unlockables, characters, pictograms, items and buildings:
+unlockables, characters, pictograms, items, buildings, collectibles and Emiko gifts:
 
 ```python
 init python:
@@ -239,6 +247,17 @@ label load_mymod:
 
     # a map of your own (optional)
     $ map_manager.load_map( Map("mymod_map", "images/mymod_map.webp", "mymod_building") )
+
+    # a collectible photo lying on a location background (per save)
+    $ register_collectibles( Collectible("mymod_photo", "images/mymod_photo.webp",
+        CollectibleSpot("cafeteria_v*", (1700, 940), 8, "instax_mint"), title = "…") )
+
+    # a gift Emiko slips into the journal: arrives the morning after its
+    # conditions hold; received gifts are kept per player, so never reuse a key
+    $ register_emiko_gifts( EmikoGift("mymod_gift", "images/mymod_gift.webp",
+        LevelCondition("5+"), note = "Typed on the polaroid's border.", title = "…") )
+
+    # Make sure you properly return at the end of your label as to not break the load order
     return
 ```
 
@@ -303,12 +322,31 @@ active flag. So the sequence is:
 Toggling a mod therefore takes effect on the next start, not immediately — tell your
 players to restart after enabling, and after a version bump (which re-disables it).
 
+### What the mod list shows
+
+The mod list counts what each mod registers, with nothing for you to declare: every
+register function above notes its entry before the active-mod check.
+
+- **What it adds** — events, actions (`add_storage`), situations, unlockables per type,
+  characters, items, pictograms, map buildings, maps, backgrounds, display names and
+  start scripts, plus the images, videos and sounds in your mod folder and their size.
+- **What it changes** — content that belongs to the base game or another mod: an
+  `Event` or any other entry registered under a key someone else registered first
+  (it replaces theirs), `overwrite_event_image`, events added to someone else's
+  action, teasers added to someone else's situation, buildings put on someone else's
+  map, display names that rename existing keys.
+- **Conflicts** — another switched-on mod replacing the same thing.
+
+Events, start scripts and display names are known at init, so they are counted for a
+switched-off mod too. Everything your loader label registers is only known while the
+mod is on; the game keeps those counts from the last start with the mod switched on.
+
 ---
 
 ## 9. A complete mod
 
 Drop this in `game/mods/SnackMod/snack_mod.rpy`, add the two images, enable **Snack
-Mod**, restart, and visit the cafeteria's *order food* action at daytime `"d"`.
+Mod**, restart, and visit the cafeteria's _order food_ action at daytime `"d"`.
 
 ```python
 ## game/mods/SnackMod/snack_mod.rpy
@@ -387,6 +425,12 @@ in `register_mod` on updates (players re-enable afterward).
 - **Register early, build late.** `register_mod` at `init -97`; events at `init 1`
   (after base pools); **everything else** (situations, unlockables, characters,
   pictograms, items, buildings) via a `register_start_method` loader label.
+- **Keep references to your own storages.** Your `init` code runs even while the mod is
+  off, but `add_storage` then doesn't put the storage into the dict. A lookup such as
+  `cafeteria_events["mymod_action"]` raises a `KeyError` and stops the game from
+  starting. Hold the object instead:
+  `mymod_action = EventStorage("mymod_action", "cafeteria")`,
+  `add_storage(cafeteria_events, mymod_action)`, `mymod_action.add_event(...)`.
 - **Restart after enabling** (and after a version bump) — see §8.
 - **Don't edit base files.** Add to base pools / situations through keys and conditions
   instead; that keeps your mod portable and update-safe.
@@ -398,22 +442,26 @@ in `register_mod` on updates (players re-enable afterward).
 ## 12. Reference
 
 ### Mod API
+
 `register_mod(key, name, version, path, description=…, author=…, translations=[…])` ·
 `set_current_mod(key)` · `is_mod_active(key)` · `get_mod_path(key)` /
 `get_current_mod_path()` · `register_start_method(label)`.
 
 ### Init timing
+
 `register_mod` → `init -97` (early) · **events** → `init 1` (after base pools, via
 `add_event`) · **everything else** (situations, unlockables, characters, pictograms,
 items, buildings, maps) → a `register_start_method` loader label (lifecycle wave).
 
 ### Content register functions (all mod-gated)
+
 `register_situations(...)` · `register_unlockables(...)` · `load_person(key, Person)` ·
 `load_pictograms(...)` / `add_pictogram(...)` · `load_item(ItemData)` ·
 `register_buildings(...)` · `map_manager.load_map(Map)` · `map_manager.add_building_to_map(map_key, building)`
-([Maps](Maps)). Events use `EventStorage.add_event(...)` at init instead.
+([Maps](Maps)) · `register_collectibles(...)` · `register_emiko_gifts(...)` (`game/scripts/journal/emiko_gifts.rpy`). Events use `EventStorage.add_event(...)` at init instead.
 
 ### Related pages
+
 - [Events](Events) — scene definitions & labels, `Pattern`s, decisions, characters
 - [Maps](Maps) — map buildings, extra maps, `add_building_to_map`
 - [Images](Images) — path resolution, PNG/WebP, how `images/…` becomes `mods/MyMod/images/…`
@@ -421,5 +469,6 @@ items, buildings, maps) → a `register_start_method` loader label (lifecycle wa
 - [Selectors](Selectors) · [Conditions](Conditions) · [Effects](Effects) · [Modifiers](Modifiers) · [Options](Options)
 
 ### Related files
+
 - `game/mods/CheatMod/cheat_mod.rpy` — the bundled reference mod
 - `game/scripts/helper.rpy` — `register_mod`, `set_current_mod`, `is_mod_active`, `get_mod_path`
