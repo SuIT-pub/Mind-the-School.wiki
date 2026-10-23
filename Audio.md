@@ -4,11 +4,12 @@
 > `AmbienceStorage`, `register_building_ambience`, `register_map_ambience`), how events
 > treat ambience, one-shot effects (`play_sound`), **music** (`MusicTrack`,
 > `register_map_music`, `register_music_pool`, `play_music`, `stop_music`) and the
-> player's sound settings. Scene sound (rhythm/voice layers) is planned — see
-> [§9](#9-planned).
+> player's sound settings, **interface sounds** (`register_ui_sound`,
+> `play_ui_sound`, `UISound`). Scene sound (rhythm/voice layers) is planned — see
+> [§10](#10-planned).
 >
-> **Status:** §1–§7 built 2026-10-20 (step 1), §8 music built 2026-10-21 (step 2);
-> §9 is planned.
+> **Status:** §1–§7 built 2026-10-20 (step 1), §8 music 2026-10-21 (step 2), §9 interface
+> sound hooks 2026-10-21 (step 3, files arriving one by one); §10 is planned.
 
 ---
 
@@ -39,7 +40,8 @@ Each mixer is one volume slider in the journal's settings page.
 | Channel | Mixer | Loops | Used for |
 |---|---|---|---|
 | `ambience_a`, `ambience_b` | `ambience` | yes | room tone, chatter, weather. Two channels so a change of location **crossfades** instead of dipping to silence; code never addresses them directly |
-| `sound` (Ren'Py default) | `sfx` ("Effects") | no | one-shots: UI, doors, props — `play_sound` |
+| `sound` (Ren'Py default) | `sfx` ("Effects") | no | one-shots in scenes: doors, props — `play_sound` |
+| `ui` | `sfx` ("Effects") | no | interface sounds (§9). Own channel, so a page turn never cuts a scene's effect |
 | `music` (Ren'Py default) | `music` | no — the playlist advances itself (§8) | map tracks, the bed under scenes, mood pools, the main menu |
 | `scene_voice` (+ more scene channels) | `voice` ("Voices") | yes | *planned, step 4* — moans, breathing, cries in scenes. `config.has_voice` stays `False` until the first scene sound ships |
 
@@ -59,7 +61,7 @@ the mixer; its default volume is `1.0`.
 
 One candidate sound. Shaped like `BGImage`:
 
-- `sound` — a file under `game/` (`"audio/empty-room.ogg"`) or an `audio.` name
+- `sound` — a file under `game/` (`"audio/ambience/empty-room.ogg"`) or an `audio.` name
   (`audio.empty_room`). Inside a mod, a relative path resolves into the mod's folder.
 - `priority` — the highest usable priority wins; ties keep declaration order.
 - `*conditions` — any [Conditions](Conditions); all must pass. Evaluated with no event
@@ -154,10 +156,11 @@ when a scene starts.
 ## 6. Files
 
 - **Format: `.ogg` (Vorbis).** MP3 encoders pad the start and end with silence, which
-  becomes an audible gap every time a loop wraps. The seven existing ambience files move
-  from `.mp3` to `.ogg`; the `audio.` names in `values.rpy` stay the same.
+  becomes an audible gap every time a loop wraps. The seven ambience loops live in
+  `game/audio/ambience/` as `.ogg` (before 0.2.2: `game/audio/*.mp3`); the `audio.` names in
+  `values.rpy` stay the same.
   Old saves still name the `.mp3` files on their channels: `config.audio_filename_callback`
-  (`_ambience_mp3_to_ogg`) swaps a missing `.mp3` for its `.ogg`, and an after-load
+  (`_relocated_ambience_filename`) sends a missing old name to its `.ogg` in `audio/ambience/`, and an after-load
   callback moves a pre-0.2.2 room-tone loop off the effects channel onto the ambience
   channels, so it doesn't play twice.
 - Loops must be cut on a zero crossing at both ends. Test a new loop by letting it wrap
@@ -171,12 +174,18 @@ when a scene starts.
   | Tier | `volume` | In game | Used for |
   |---|---|---|---|
   | busy | `1.0` | −27 LUFS | chatter, an active gym, a full cafeteria |
-  | outdoors | `0.8` | −29 LUFS | map day/night, the courtyard at night |
+  | outdoors | `0.8` | −29 LUFS | the courtyard at night |
+  | map | `0.6` | −31 LUFS | map day/night: outdoors at 75 %, so the map stays calm |
   | quiet room | `0.6` | −31 LUFS | `empty_room`, an empty cafeteria |
 
   A new file that needs `volume = 0.1` to fit is a file that needs re-levelling.
-- Licence: record the source and licence of every file in the journal credits. Several
-  royalty-free libraries forbid adult or commercial use — check both.
+- Licence: record the source and licence of every file in `game/audio/ambience/CREDITS.txt` and
+  the journal credits. Several royalty-free libraries forbid adult or commercial use —
+  check both. **Pixabay is out**: its licence bans use in connection with pornographic
+  content. Freesound under CC0 or CC BY works; never NC.
+- Loops: an ambience file loops forever, so its end is crossfaded into its start
+  (a few seconds, equal power). A long recording is cut to its steadiest 90 s: a door
+  slam or a whistle in the loop is something players learn to hear.
 
 ---
 
@@ -205,7 +214,7 @@ always there. The rules below keep it from becoming wallpaper.
 | Where | What plays |
 |---|---|
 | Main menu | `register_menu_music(track)`, looped (`label before_main_menu`) |
-| Map | the map's track **once** when a new daytime begins, then only ambience. Coming back within the same daytime: ambience only. A track that covers several daytimes in a row (noon → afternoon) starts once, not at every step |
+| Map | the map's track **once** (at `MUSIC_MAP_VOLUME` = 0.75 → −22.5 LUFS) when a new daytime begins, then only ambience. Coming back within the same daytime: ambience only. A track that covers several daytimes in a row (noon → afternoon) starts once, not at every step |
 | Building menus | whatever is playing keeps playing; they have no music of their own |
 | Events | `begin_event` starts the **bed** pool unless it already plays; a scene changes mood with `play_music(pool)` or goes quiet with `stop_music()` |
 | Journal | whatever is playing keeps playing; a replay's bed stops when it returns to the journal |
@@ -278,15 +287,60 @@ or ND.
 
 ---
 
-## 9. Planned
+## 9. Interface sounds
 
-- **UI effects** (step 3): journal page turns, collectible pickup, decision clicks.
+Few and diegetic: the journal is leather, paper, pencil and polaroids, so its sounds
+are too — no synth beeps, no hover sounds, no click on every button. Only moments
+that mean something get one.
+
+| Key | When | Hook |
+|---|---|---|
+| `journal_open` | the journal opens from the map, or as the game menu mid event | `label start_journal`, `label game_menu` |
+| `journal_close` | every way out of the journal | `journal_close_action()` |
+| `page_turn` | a side ribbon (or its digit key) or a sub-page ribbon | `journal_book` / `journal_sub_ribbons` |
+| `choice` | a decision is picked, by click or number key | `jr_choice_slip`, the number keys in `call_menu` |
+| `collect` | a polaroid is picked up | `collect_collectible` |
+| `gift` | Emiko's gift is kept | `receive_emiko_gift` |
+| `notify` | a notification slip appears; the map's batch gets one sound | `show_notify_message`, `call_notify` |
+| `journal_entry` | arriving on the map after a new journal entry appeared (the journal icon lights up); once per batch, not on every return while it stays lit | `JournalAlertManager.take_announcement` in `map_overview` |
+| `milestone` | the school climbs a level (not the 0 → 1 setup), an unlockable is unlocked, a situation is resolved | `Char.set_level`, `UnlockableUnlockEffect.apply`, `Situation.complete` |
+
+```python
+init 1 python:
+    set_current_mod('base')
+    register_ui_sound("page_turn", "audio/ui/page-turn.ogg", volume = 0.6)
+```
+
+A key without a registered sound stays **silent**, so the hooks exist before the
+files do. In a screen: `action [UISound("page_turn"), Call(...)]`; in Python:
+`play_ui_sound("collect")`. A mod can register its own key and play it the same way.
+
+**One moment, one sound.** A collected photo also raises a notification, an unlock
+both applies its effect and completes its situation. Within `UI_SOUND_GUARD` (0.6 s)
+a lower-ranked sound is dropped, and a milestone does not ring twice. Ranks
+(`UI_SOUND_RANKS`): `milestone` 3 · `collect`, `gift`, `journal_entry`, `journal_open`,
+`journal_close` 2 · everything else 1. Quick page turns and clicks stay audible.
+
+**Base sounds** (`game/scripts/ui_sounds.rpy`, files in `game/audio/ui/`, sources in
+its `CREDITS.txt`): leather diary for open/close, a paper page turn, one pencil
+recording for `choice` (first stroke), `notify` (a later stroke) and `journal_entry`
+(the whole take), a dealt card for `collect`, a chime for `gift`, a singing-bowl
+strike for `milestone`. Cut and levelled to an RMS target over the audible part
+(around −27 dBFS for clicks, −21 for the milestone), peak ≤ −1 dBFS.
+
+**Files:** short (under 2 s; the milestone bowl rings out longer), no leading silence, little room reverb; level by ear
+with `volume`. Same licence rules as music: CC0, CC BY or CC BY-SA, never NC or ND.
+
+---
+
+## 10. Planned
+
 - **Scene sound** (step 4): `SceneSound(rhythm=..., voice=...)` on `show_video` steps,
   voice profiles per character, on the `scene_*` channels and the `voice` mixer (§2).
 
 ---
 
-## 10. API
+## 11. API
 
 **Classes** — `Ambience(sound, priority, *conditions, volume=1.0)` ·
 `AmbienceStorage(fallback, *ambiences)` with `add_ambience(*ambience)`,
@@ -311,7 +365,11 @@ its volume, whether it is ducked, and the current location `(kind, key)`.
 `add_to_music_pool(key, *tracks)` · `register_menu_music(track)` ·
 `play_music(pool, volume=None)` · `stop_music(fadeout=MUSIC_FADE)` ·
 `play_map_music(key)` (map_entry) · `start_event_music(**kwargs)` (begin_event) ·
-constants `MUSIC_REFERENCE_LUFS = -20` · `MUSIC_BED_VOLUME = 0.5` · `MUSIC_FADE = 2.0`.
+constants `MUSIC_REFERENCE_LUFS = -20` · `MUSIC_MAP_VOLUME = 0.75` · `MUSIC_BED_VOLUME = 0.5` · `MUSIC_FADE = 2.0`.
+
+**Interface sounds** — `register_ui_sound(key, sound, volume=1.0, rank=None)` ·
+`play_ui_sound(key)` · `UISound(key)` (screen action) · `UI_SOUND_GUARD = 0.6` ·
+`UI_SOUND_RANKS`.
 
 **Mod overview** — a registration shows under *Ambience*; registering a key another
 mod owns lists it under *Places with replaced ambience*, `add_ambience` on someone
@@ -320,7 +378,10 @@ else's place under *Existing places with new ambience*.
 ### Related files
 - `game/scripts/audio.rpy` — channels, classes, registry, playback, music playlist
 - `game/scripts/music.rpy` — the base game's map tracks, pools and menu music
+- `game/audio/ambience/CREDITS.txt` — source, licence and edits of every ambience loop
 - `game/audio/music/CREDITS.txt` — titles, sources and licences of every track
+- `game/scripts/ui_sounds.rpy` — the base game's interface sound registrations
+- `game/audio/ui/CREDITS.txt` — source, licence and edits of every interface sound
 - `game/scripts/values.rpy` — `audio.` names
 - `game/scripts/event.rpy` — `begin_event` / `end_event` ducking
 - `game/scripts/overview.rpy` — `map_entry`, `label building`
