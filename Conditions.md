@@ -228,6 +228,7 @@ ranges** — the shared number-pattern grammar is documented in
 | `IntroCondition(is_intro=True, *options)` | **legacy**, unused. Date-based intro gate (before 10 Jan 2023), replaced by `FlagCondition("intro")` |
 | `TutorialCondition(*options)` | tutorial state |
 | `CheckReplay(condition, *options)` | wraps a condition so it also evaluates in replay |
+| `KinkCondition(*keys)` | none of the kinks is turned off by the player (`yes`, `neutral` and "yes, for now" pass; an open kink is asked about right before the event runs). Also applies in replays, never listed in journal requirements — see [Kinks](Kinks) |
 | `RandomCondition(threshold, limit=100, *options)` | a random roll below `threshold` out of `limit` (probabilistic gate) |
 
 ### Situations, unlockables & PTA
@@ -240,7 +241,8 @@ ranges** — the shared number-pattern grammar is documented in
 | `BuildingCondition(key, *options)` | a map building is currently open ([Maps](Maps)) |
 | `HasAnythingInCollectionGameDataCondition(collection_key, *options)` | a GameData collection is non-empty (backs building open/closed) |
 | `VoteProposalFreeCondition(*options)` | no PTA proposal is currently scheduled (gate for Schedule Vote) |
-| `JournalVoteCondition(journal_obj, *options)` / `JournalNRVoteCondition(*options)` | PTA vote journal state |
+| `JournalVoteCondition(unlockable_key, *options, group_index=-1)` | the scheduled PTA vote is for this unlockable (with `group_index`: only that group member). Gates a **story vote** fragment in `pta_vote_storage`; creating it also claims that vote, so the generic vote scene skips it |
+| `JournalNRVoteCondition(*options)` | the scheduled vote is **not** claimed by any story vote (the generic vote scene uses it) |
 
 ### Gating helpers
 

@@ -346,6 +346,10 @@ won vote, it consumes the reserved stash instead of charging again. On
 schedule the amount is set aside with `reserve_money`; on failure/cancel it is
 returned with `release_money`.
 
+The Schedule Vote measure names the reserved total on its own ("sets aside $1500:
+spent if it passes, returned if it fails or is cancelled"). Say what the money buys
+in your `SituationDescription` too; the measure text only states the amount.
+
 The pairing is matched by **absolute value**, and the self-test enforces it
 (codes 800–803, see [§15](#15-reference-tables)): every `MoneyCondition` needs a
 cost `MoneyEffect` of equal magnitude carrying the escrow option, and vice versa.
@@ -466,8 +470,34 @@ Unlockable(
     thumbnail=None,           # journal image (inherited Situation thumbnail)
     group_index=-1,           # chain level; -1 = standalone
     inject_default_cancel=True,  # False → supply your own Cancel measure
+    pitch=None,               # what the headmaster tells the PTA (str or [lines…])
+    vote_comments=None,       # {bar key: {"yes": …, "no": …}} faction speakers' lines
 )
 ```
+
+`pitch` is spoken in the generic vote scene (see [§12](#story-votes-a-vote-scene-of-your-own)).
+The description is the headmaster's private journal note and is never read out at
+the meeting. Without `pitch` he says one stock line for the `type_key`
+(`UNLOCKABLE_STOCK_PITCH`). Write the pitch as speech to the people at the table:
+the parents, teachers and the student representative are listening.
+
+After the pitch, one member speaks for each faction bar and gives its vote. The
+speaker is picked at random (`PTA_FACTION_SPEAKERS`: a teacher for `"Teachers"`, a
+parent for `"Parents"`, Yuriko for `"Students"`) and shown in her
+`pta_vote <level> <Name>` render at her faction's level. She says her stock yes/no
+line (`PTA_STOCK_VOTE_COMMENTS`) unless the Unlockable brings its own:
+
+```python
+vote_comments={
+    "Parents": {
+        "yes": "If it keeps the girls out of the kiosk queue, I'm for it.",
+        "no": ["We've seen the costs.", "The parents vote no."],   # str or [lines…]
+    },
+},
+```
+
+The comment is said by whoever was picked, so write it for the faction, not for one
+person. A bar whose key is not a faction (a mod's own bar) is counted silently.
 
 Supporting helpers you will use inside `*elements`:
 
@@ -596,6 +626,40 @@ range is hung into a building pool exactly like a Situation event — declare a
 matching pool/threshold conditions (`SituationPoolCondition`,
 `ThresholdReachedCondition`). No Unlockable-specific API is needed; the Situation
 pool mechanism already covers "PTA discussion at these bar levels".
+
+### Story votes (a vote scene of your own)
+
+By default the Friday meeting plays the generic vote scene (`pta_vote_unregistered_1`):
+the headmaster names the proposal and speaks its `pitch` (or the stock line for its
+type), the votes are rolled, and one speaker per faction gives her faction's vote
+(`vote_comments`, see [§10](#10-the-definition-helper-author-api)).
+To give an Unlockable its own scene, add a fragment to `pta_vote_storage` gated by
+`JournalVoteCondition`. Constructing that condition claims the vote, so the
+generic scene steps aside for it. For one member of a group, pass `group_index`;
+without it the scene claims every level of the key.
+
+```python
+pta_vote_storage.add_event(EventFragment(2, "pta_vote_theoretical_sex_ed_1",
+    JournalVoteCondition("sex_ed", group_index = 1),
+    Pattern("main", "images/events/sex_ed_intro/pta_vote_theoretical_sex_ed_1/pta_vote_theoretical_sex_ed_1 <step>.webp"),
+))
+```
+
+The scene rolls the votes from the campaign bars and hands the outcome to the shared
+result label. **Always** finish through `pta_vote_result`: it sets the vote-won
+flag and runs the unlock, applies the failure penalty, refunds escrowed money and
+frees the Schedule Vote slot. A scene that skips it leaves the campaign stuck.
+
+```renpy
+$ unlockable = get_value("vote_proposal", **kwargs)
+# one vote per bar, in bar order — map them to the bar keys for per-faction lines
+$ votes = dict(zip([bar.key for bar in unlockable.get_bars()], unlockable.roll_votes()))
+$ end_choice = get_end_choice(*votes.values())
+# ... dialogue branching on votes["Teachers"], votes["Parents"], ...
+call pta_vote_result(unlockable, end_choice, True)
+```
+
+Full example: `pta_vote_theoretical_sex_ed_1` in `game/scripts/events/sex_ed_intro.rpy`.
 
 ---
 

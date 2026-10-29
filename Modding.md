@@ -151,14 +151,24 @@ init -97 python:
         description="Adds a small cafeteria scene.",
         author="YourName",
         # translations=["translations.csv"],   # optional
+        # kinks=[Kink("mymod_kink", "My Kink", "Neutral one-line description.")],  # optional
     )
 ```
+
+**Kinks** (`kinks`) are content preferences the player can allow, block or be asked
+about; gate your content on them with `KinkCondition` / `kink_check`. A key another
+mod or the base game already registered is shared — one kink, one setting. See
+[Kinks](Kinks).
 
 **Names files** (`translations`) hold one `key;Name` per line. Blank lines and `#`
 lines are skipped, only the first `;` splits, and both halves are trimmed. Broken
 lines, duplicates and missing files are logged with file and line. Run
 `python tools/validate_names.py` to check every names file before shipping; it also
-flags names your mod replaces in the base game.
+flags names your mod replaces in the base game. The same check runs in-game from
+journal → Cheats → Debug → "Check names files"; its findings land on the Logs page.
+Keys built at runtime can't be checked statically: switch on "Log missing names"
+on the same page and the game warns once per key whenever a name lookup misses
+(off by default).
 
 `register_mod(key, name, version, path, **meta)` writes the mod into
 `persistent.modList`. A mod is registered **inactive by default**, and **bumping the
@@ -274,6 +284,58 @@ You can also add **teasers/pictograms to base situations**, **events to base poo
 and gate base events on your progress — all without editing base files. Prefix your
 keys (`mymod_…`) so they never collide.
 
+### Replacing and changing base events
+
+Three functions change an event the base game (or another mod) registered. They run
+**once at load time** — in **`init 2` or later**, after `set_current_mod(...)` — and do
+nothing while your mod is off. Afterwards the game holds one ordinary event under the
+key, so selection, menus, highlights and the kink prompt treat it like any other.
+
+> **Why `init 2`:** the base game creates all its events in `init 1`. Within the same
+> priority Ren'Py runs files in path order, and `game/mods/…` sorts before
+> `game/scripts/…`, so an `init 1` block in your mod runs **before** the base events
+> exist. The call then finds nothing, logs "no event '…'" (category `event`) and the
+> game plays the original. To change another mod's event, run after that mod's
+> `init` block too.
+
+```python
+init 2 python:
+    set_current_mod('mymod_key')
+
+    # play your own scene, keep the definition (conditions, images, priority)
+    set_event_label("truth_or_dare_1", "mymod_truth_or_dare_1", title = "Truth or Dare (My Mod)")
+
+    # replace the whole definition; the new event must carry the same key
+    replace_event("truth_or_dare_2", Event(3, "truth_or_dare_2",
+        TimeCondition(daytime = "n"), KinkCondition("mymod_kink"),
+        Pattern("main", "images/mymod_truth_or_dare_2 <step>.webp"),
+        label = "mymod_truth_or_dare_2"))
+
+    # add conditions to an existing event
+    add_event_conditions("truth_or_dare_3", LevelCondition("3+"))
+```
+
+- **`set_event_label(key, label, title=None)`** — only the scene changes. It works on a
+  copy, so the original and its gallery entry stay as they were. `title` names the new
+  scene (a names-file entry for the label wins over it).
+- **`replace_event(key, event)`** — swaps the event in every storage that holds the key,
+  fragment storages included, and in the event register. The replacement **must use
+  the same key**: that keeps "seen", progress and every story chain waiting on the key
+  intact. It replaces everything, so if you add a kink, give players an alternative
+  yourself (see [Kinks §8](Kinks#8-conventions)).
+- **`add_event_conditions(key, *conditions)`** — appends conditions (only conditions,
+  no selectors, options or patterns).
+- **Gallery:** a scene you swapped in is filed under its label, so it gets an entry of
+  its own; the base entry, if the player saw it, keeps replaying the base scene with
+  its own values. Give your scene `title=` (or a names-file entry for its label), or both
+  entries carry the same name.
+- **Two mods, same key:** the one that runs last wins, like `overwrite_event`. The mod
+  page lists replaced events and added conditions under "What it changes".
+
+To add family ties between people that already exist, use
+`add_person_relations("luna_clark", sister_of = ["seraphina_clark"])` in your start
+loader — see [Kinks §7](Kinks#7-family-relations).
+
 ---
 
 ## 6. Step 4 — assets
@@ -378,8 +440,7 @@ init 1 python:
 label snackmod_snack_chat(**kwargs):
     $ begin_event(**kwargs)
     $ snack = get_value("snack", **kwargs)
-    $ miwa  = Person["miwa_igarashi"]
-    $ image = convert_pattern("main", **kwargs)
+    $ image = convert_pattern("main", **kwargs)     # `miwa` is bound by begin_event
     $ image.show(0)
     miwa.say "Ooh, a [snack]! My favourite."
     $ image.show(1)
@@ -443,14 +504,18 @@ in `register_mod` on updates (players re-enable afterward).
 
 ### Mod API
 
-`register_mod(key, name, version, path, description=…, author=…, translations=[…])` ·
+`register_mod(key, name, version, path, description=…, author=…, translations=[…], kinks=[…])` ·
 `set_current_mod(key)` · `is_mod_active(key)` · `get_mod_path(key)` /
-`get_current_mod_path()` · `register_start_method(label)`.
+`get_current_mod_path()` · `register_start_method(label)` ·
+`replace_event(key, event)` · `set_event_label(key, label, title=None)` ·
+`add_event_conditions(key, *conditions)` · `add_person_relations(person, **relations)`.
 
 ### Init timing
 
 `register_mod` → `init -97` (early) · **events** → `init 1` (after base pools, via
-`add_event`) · **everything else** (situations, unlockables, characters, pictograms,
+`add_event`) · **replacing or changing existing events** (`replace_event`,
+`set_event_label`, `add_event_conditions`) → `init 2` (after the base events) ·
+**everything else** (situations, unlockables, characters, pictograms,
 items, buildings, maps) → a `register_start_method` loader label (lifecycle wave).
 
 ### Content register functions (all mod-gated)
@@ -468,6 +533,7 @@ items, buildings, maps) → a `register_start_method` loader label (lifecycle wa
 - [Audio](Audio) — ambience for your buildings and maps, adding sound to base locations
 - [Building Situations](Building-Situations) / [Building Unlockables](Building-Unlockables) — the `register_start_method` loader pattern
 - [Selectors](Selectors) · [Conditions](Conditions) · [Effects](Effects) · [Modifiers](Modifiers) · [Options](Options)
+- [Kinks](Kinks) — content preferences, `KinkCondition`, `kink_check`, family relations
 
 ### Related files
 

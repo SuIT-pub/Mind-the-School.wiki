@@ -100,11 +100,16 @@ All four subclass `Event`; the differences are how they select/run their content
 
 ```python
 Event(select_type, event, *conditions_selectors_options_patterns,
-      thumbnail="", register_self=True, override_location=None, title=None)
+      thumbnail="", register_self=True, override_location=None, title=None, label=None)
 ```
 
 - **`select_type`** — priority 1/2/3 (§5).
-- **`event`** — the scene label name (string).
+- **`event`** — the event's key, and by default also the name of its scene label.
+- **`label`** — the scene label to play when it differs from the key. Mods use it to
+  point a base event at a scene of their own ([Modding §5](Modding#replacing-and-changing-base-events)).
+  The key stays the event's identity ("seen", progress, conditions); the gallery files
+  the scene under its label, so a swapped-in scene gets an entry of its own
+  (`event.get_gallery_name()`). `EventComposite` and `EventFragment` take it too.
 - **`*args`** — a **mixed list** sorted by type: `Condition` (gates), `Selector`
   (values), `Option` (flags), `Pattern` (images) — in any order (§4).
 - **`thumbnail`** — journal/menu image (falls back to `journal/empty_image_wide.webp`).
@@ -116,6 +121,8 @@ Event(select_type, event, *conditions_selectors_options_patterns,
   in a names file (`translations.csv`, a mod's `names.csv`) still wins, so a mod can
   rename a base event without touching its definition. With neither, the raw id shows
   and developer builds log it once. All three subclasses take `title` too.
+  For an event whose `label` differs from its key, a names-file entry for the **label**
+  comes first, then `title`, then the key's entry (which names the original scene).
   When you move a name from the CSV to `title=`, delete the CSV line, or the title never
   shows; `python tools/validate_names.py` reports that case as an error.
 
@@ -141,6 +148,13 @@ EventFragment(select_type, event, *conditions, thumbnail="", title=None)
 A scene that lives in a `FragmentStorage` (location `"fragment"`) and is pulled into a
 composite. Authored like a normal event label; it does **not** register into a
 location pool.
+
+A fragment label must **end with `$ end_event(...)`**, which hands over to the next
+fragment or ends the composite. It is entered via `call_event`, which returns to the
+same statement, so a plain `return` re-runs the fragment forever.
+
+Content gated on a player's kink settings uses `KinkCondition`; how composites and
+fragments handle kinks is described in [Kinks §5](Kinks#5-composites-and-fragments).
 
 ### `EventSelect` — a routing menu
 
@@ -368,8 +382,9 @@ label truth_or_dare_2(**kwargs):
   **blocks rollback** (locking in rolled selector values and choices), marks the
   event **seen** (`set_event_seen`), starts a `Gallery_Manager` for replay
   (unless `no_gallery=True` in kwargs), and `init_paperdoll_manager()`. It also
-  **binds `headmaster` and `emiko`** (the two ever-present speakers) so the scene can
-  use them without a per-event `$ ... = Person[...]` — see [Dialogue](Dialogue). Bump
+  **binds every registered `Person`** under its speaker name (`aona_komuro` → `aona`,
+  plus `headmaster` and `emiko`) so the scene can speak without a per-event
+  `$ ... = Person[...]` — see [Dialogue](Dialogue#speaker-names). Bump
   `version` when a scene's structure changes so stale replays are invalidated.
 - **`$ end_event(return_type="new_daytime", **kwargs)`** — call it last. `"new_daytime"`
   advances to the next daytime segment; `"map_entry"` returns to the map; in replay it
@@ -394,14 +409,29 @@ getters** so they are recorded for replay:
 |--------|---------|
 | `get_value(key, alt=None, **kwargs)` | the rolled selector value (and registers it for replay) |
 | `get_value_ng(key, alt=None, **kwargs)` | same, **without** registering (transient) |
-| `get_stat_value(key, ranges, alt=100, **kwargs)` | a stat-selector value normalized into `ranges` |
+| `get_stat_value(key, ranges=None, alt=100, **kwargs)` | the raw stat-selector value; the gallery files it under the highest boundary of `ranges` it reaches (0 below the lowest), so the replay offers one option per block. Leave `ranges` out to use the `StatSelector`'s own range |
 | `get_level(key, **kwargs)` | a character's level (replay-safe) |
 | `get_kwargs(key, alt, **kwargs)` | a raw kwarg (not a selector value) |
 
 ```python
 $ topic  = get_value("topic", **kwargs)
-$ level  = get_stat_value("corr", [0, 40, 70, 100], **kwargs)
+$ corr   = get_stat_value("corr", **kwargs)     # range from StatSelector("corr", ..., [40, 70])
+if corr >= 70:
+    ...
+elif corr >= 40:
+    ...
 ```
+
+The range lists **the thresholds your branches use**, and the branches compare with
+`>=` against exactly those values. The scene keeps the raw value (stat changes and
+modifiers need it), the replay gets the block value: a live 75 and 70 both replay as
+70, a live 39 replays as 0, and `corr >= 70` / `corr >= 40` pick the same path either
+way. A branch on a value that isn't a boundary (`corr > 70`, `corr >= 65`) can take a
+different path in the replay.
+
+Write a stat's range **once**, on its `StatSelector`. Pass `ranges` to `get_stat_value`
+only for a value that has no `StatSelector` (e.g. a progress value); an explicit
+`ranges` wins over the selector's.
 
 Prefer `get_value` over reaching into `kwargs["values"]` directly — the registration is
 what makes the scene replayable. `<key>` placeholders in image paths are filled from
@@ -534,12 +564,12 @@ Dialogue uses Ren'Py `say` statements with a **Character** object.
 
 ### Fixed characters
 
-Keep the **`Person` object** and speak through its speech-mode properties — you get
+Speak through the **`Person` object** and its speech-mode properties — you get
 dialogue *and* access to the rest of the person (name, level, …) from one variable, no
-second definition:
+second definition. `begin_event` binds every person under its speaker name (the key up to
+the first `_`, or `Person(speaker=...)`), so there is nothing to look up:
 
 ```python
-$ miwa = Person["miwa_igarashi"]
 miwa.say     "That was crazy..."
 miwa.think   "...why did she do that?"
 miwa.whisper "Don't tell anyone."
@@ -565,13 +595,13 @@ works and returns the same `Character` (`char_type` ∈ `""` / `"thought"` / `"w
 some events still carry. Each property access builds a new `Character`; that's cheap
 and behaves identically (same name, `retain=False`).
 
-The player (**Headmaster**) and the secretary (**Emiko**) are full `Person`s too, and
-**`begin_event` binds them for you** — no `$ headmaster = Person[...]` needed. The
+The player (**Headmaster**) and the secretary (**Emiko**) are full `Person`s too, bound
+the same way — no `$ headmaster = Person[...]` needed. The
 Headmaster has a player-chosen, save-specific name (resolved live), so his def carries
 no name; Emiko picks up the secretary look automatically:
 
 ```python
-$ begin_event(**kwargs)      # binds `headmaster` and `emiko`
+$ begin_event(**kwargs)      # binds every person, `headmaster` and `emiko` included
 emiko "Anything urgent this morning?"
 headmaster.think "Same plaque, still 'in process.'"
 headmaster "Chase it today."
@@ -944,7 +974,7 @@ init 1 python:
 `label <event>(**kwargs):` → `$ begin_event(**kwargs)` … `$ end_event("new_daytime", **kwargs)`.
 
 ### Value getters
-`get_value(key, alt, **kwargs)` · `get_value_ng(...)` · `get_stat_value(key, ranges, alt, **kwargs)` ·
+`get_value(key, alt, **kwargs)` · `get_value_ng(...)` · `get_stat_value(key, ranges=None, alt, **kwargs)` ·
 `get_level(key, **kwargs)` · `get_kwargs(key, alt, **kwargs)`.
 
 ### Images / video

@@ -112,7 +112,7 @@ usual "why isn't it working" cases.
 ## 1. What is a Situation?
 
 A **Situation** represents an ongoing problem or development at the school that
-the player can actively influence — e.g. "Cafeteria Crisis" or "Body Conflict".
+the player can actively influence — e.g. "Sex Ed Preparations" or "New Yoga Outfits".
 It replaces the classic quest system as the primary player-guidance system.
 
 The key difference from a quest: the player does **not** work through a
@@ -357,6 +357,12 @@ situation_manager.apply_progress_change("situation:cafeteria_crisis:main", 8)
 > Caveat: the character-scoped **`StatEffect`** does *not* route here — it targets a
 > character's stat via `char_obj`. Use the module-level `change_stat` or the
 > modifier stat-change labels for bar pushes.
+>
+> **Reading works the same way.** The module-level `get_stat_number` returns the
+> bar value for a situation key (`get_stat_number("situation:cafeteria_crisis:main")`),
+> in every state, including after the situation completed. An unknown situation or
+> bar reads as `0` and logs a warning once per key. `ALL` is write-only: there is no
+> single value to read.
 
 Direct bar pushes (`apply_progress_change`, `change_stat("situation:…")`, and
 the modifier stat-change labels) are a **no-op** while the Situation is not
@@ -445,9 +451,32 @@ Bar("main", limits=(-20, 40), start_modifiers=[
 - A `Selector` value is **rolled fresh** on every activation (not the selector's
   cached value). If it rolls something that isn't a number, the entry is skipped
   and an error is logged (category `situation`).
-- `stat` cannot be combined with `condition` or a Selector value (self-test 778,
-  the entry is rejected).
+- `stat` and a Selector value both supply the operand and cannot be combined
+  (self-test 778, the entry is rejected). A `condition` can gate either.
 - Conditional entries go through the same operator order as every other entry.
+
+##### Another situation's bar as the source
+
+`stat` also takes a situation bar key (`situation:<situation_key>:<bar_key>`), the
+same key `change_stat` writes to. The bar is read at activation, so one situation
+can start where another one ended:
+
+```python
+# the campaign's Teachers bar starts at 10 + (preparation bar x 0.5)
+Bar("Teachers", limits=(0, 100), start_base=10, start_modifiers=[
+    StartModifier("+", 0.5, stat="situation:sex_ed_preparations:main",
+                  condition=SituationStateCondition("completed", "sex_ed_preparations")),
+])
+```
+
+- Only `+` is supported (bar value × weight). The other operators' stat formulas
+  assume a 0–100 scale; anything else fails self-test 779.
+- At load only the key's shape is checked (768 if malformed). The source situation
+  may register later, so the bar is looked up at activation; if it doesn't exist
+  the entry reads 0 and a warning is logged once per key.
+- A completed situation keeps its last bar value, so reading it after the end is the
+  normal case. Gate with `SituationStateCondition` if the carry-over should only
+  happen after the source actually finished.
 
 ##### Thresholds the start value jumps past
 
@@ -495,7 +524,9 @@ A defined point on the bar where something happens. Two types:
 - **Blocking** (`BlockingThreshold`): the bar cannot rise past this point until a
   `Condition` is met. Use: narratively critical beats that MUST happen in a
   certain order ("the PTA vote must take place"). Effectively a quest goal that
-  doesn't feel like one.
+  doesn't feel like one. If the condition **already holds** when the bar reaches
+  the bound, the gate clears on the spot (effects fire) and the rest of the move
+  carries on, so an event can set progress and push the bar in the same breath.
 
 Every threshold carries two hint texts:
 - `approach_hint` — shown while the bar is **below** the threshold. Vague
@@ -756,7 +787,9 @@ directly, use the **definition helpers** — they reduce boilerplate (no manual
 
 ## 6. Full example
 
-Here is a real single-bar Situation (abridged from `load_situations`):
+Here is an example single-bar Situation. `cafeteria_crisis` was the system's first
+test case and is no longer registered in the game; the other snippets on this page
+reuse its key as an example.
 
 ```python
 Situation("cafeteria_crisis", "Cafeteria Crisis",
@@ -967,12 +1000,12 @@ definition is updated, the save state is preserved.
 
 Thanks to the pull architecture of teasers, you can add your own teasers to an
 existing Situation **without touching base code** — e.g. a mod event as another
-observation for "Cafeteria Crisis":
+observation for "New Management":
 
 ```python
-$ situation_manager.get_situation("cafeteria_crisis").add_teaser(
+$ situation_manager.get_situation("new_management").add_teaser(
     Teaser("mymod_extra_hint",
-        "A supplier left a flyer — cheaper ingredients, if someone asks.",
+        "A teacher left a note in my tray — she wants a word about the staff room, in private.",
         EventSeenCondition(True, "mymod_supplier_event"),
         note_type="insight")
 )
@@ -1138,7 +1171,12 @@ projection entirely:
 ### Growth clamp
 
 A blocking threshold caps **each of its bounded bars individually** at that bar's
-bound until it is completed. Unbounded bars keep growing freely. Author rule: for
+bound until it is completed. Unbounded bars keep growing freely. A gate whose
+condition is already fulfilled at the moment a bar reaches it (and whose other
+bounded bars are at their bounds too) doesn't cap: it is cleared right away —
+a plain gate latches and fires, a timed one goes into its hold and keeps its
+timeout effects — and the move continues to the next unmet gate. A check left
+over from an earlier clamp is dropped, so the gate never fires twice. Author rule: for
 each bar, the bounds of consecutive blocking thresholds must be **monotonic** in the
 growth direction — non-monotonic (crossing) bounds risk a softlock and trip the
 load-time check (error 791; the offending threshold is skipped with a non-blocking
@@ -1599,6 +1637,9 @@ for `value_percent`** (normalized automatically).
 ### Teaser `layout`
 Text: `text_full`, `text_aside` · Photo: `photo_left`, `photo_right`, `photo_top`
 (only with `image`). If omitted: random on activation.
+With a side photo, the interpretation moves full width under the photo once it would
+hang below it and the observation already fills the photo's height to within two
+lines. A short observation keeps it beside the photo.
 
 ### Common conditions
 | Goal | Condition |
@@ -1619,7 +1660,8 @@ More in `game/scripts/conditions.rpy`.
 | 718/719 | Blocking threshold without `threshold_hint`+condition, or empty `approach_hint` |
 | 730/731 · 740–744 · 750–752 | SituationEffect field errors (game-data / stat / bar / rhythm) |
 | 760–764 | `SituationEffectGeneral`: invalid `key`, no effect, non-`Effect` item, bad/empty descriptions, non-bool `revert` |
-| 776/777/778 | Conditional `StartModifier`: `condition` not a `Condition`, value neither number nor `Selector`, `stat` combined with condition/selector |
+| 776/777/778 | Conditional `StartModifier`: `condition` not a `Condition`, value neither number nor `Selector`, `stat` combined with a Selector value |
+| 779 | `StartModifier` with a situation bar source and an operator other than `+` |
 | 780 | Resolution without an effect |
 | 781/782 | Resolution mode not `ALL`/`ANY` |
 | 784 | `NegativeResolution` `grace_count` invalid |

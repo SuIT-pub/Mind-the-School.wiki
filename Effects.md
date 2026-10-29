@@ -88,7 +88,7 @@ Whether `revert` actually undoes depends on the effect. Three groups:
 - **Symmetric (inverse) revert:** `StatEffect`, `MoneyEffect` — `apply` adds/sets,
   `revert` applies the inverse. Correct even if the effect object is fresh, because
   it's pure arithmetic. `revert` respects the `EffectNoRevert` option (skips undo).
-- **Stored-previous revert:** `ValueEffect`, `ProgressEffect`,
+- **Stored-previous revert:** `ValueEffect`, `ProgressEffect`, `TimerEffect`,
   `UnlockableUnlockEffect` — `apply` remembers the prior value and `revert` restores
   it. A genuine undo, but it needs the *same* instance that applied it.
 - **No revert:** the default (`revert` does nothing) — `NotificationEffect`,
@@ -152,7 +152,8 @@ constructor's own args: `MoneyEffect("cost", -1500, "ADD", EffectNoRevertOption(
 
 | Constructor | Does |
 |-------------|------|
-| `ProgressEffect(key, value=1, *options)` | set an event-series progress step (stores previous → reverts) |
+| `ProgressEffect(key, value=1, *options)` | advance an event-series progress by `value` steps, same store as `set_progress`/`get_progress` (stores previous → reverts; a key it created is removed again) |
+| `TimerEffect(key, new_time="today", *options)` | start a timer, the store `set_timer` / `TimerCondition` use (stores previous → reverts; a timer it created is removed) |
 | `ValueEffect(key, value, *options)` | set a registered value / flag (stores previous → reverts) |
 | `ChangeKwargsEffect(key, value)` | inject/overwrite a kwarg for the rest of the current event flow |
 | `SetProficiencyEffect(subject, *, level=0, xp=0)` | set a teaching proficiency |
@@ -185,11 +186,11 @@ constructor's own args: `MoneyEffect("cost", -1500, "ADD", EffectNoRevertOption(
 | `UnlockableUnlockEffect(unlockable_situation_key, group_key=None, group_index=-1, *options)` | mark an unlockable unlocked (+ group level); reverts. Injected by the Unlockable machinery — you don't add it yourself |
 | `ScheduleVoteEffect(situation_key, *options)` | put an item on the PTA schedule; reverts |
 
-### Quests (legacy path)
+### Quests (removed)
 
 | Constructor | Does |
 |-------------|------|
-| `QuestCompleteEffect(quest_type, key)` · `QuestVisibleEffect(...)` · `QuestInvisibleEffect(...)` · `QuestActivateEffect(key)` | drive the legacy quest system (Situations/Unlockables replaced quests for new content) |
+| `QuestCompleteEffect(quest_type, key)` · `QuestVisibleEffect(...)` · `QuestInvisibleEffect(...)` · `QuestActivateEffect(key)` | **deprecated, do nothing.** The quest system is archived; the classes only remain so old saves unpickle. Use Situations ([Building-Situations](Building-Situations)) or Unlockables instead |
 
 ### UI & placeholders
 
@@ -288,7 +289,7 @@ inside a situation — `SituationEffectBarChangeModifier` / `SituationEffectRegu
 
 ### Revert behavior by effect
 - Inverse: `StatEffect`, `MoneyEffect`
-- Stored-previous: `ValueEffect`, `ProgressEffect`, `UnlockableUnlockEffect`
+- Stored-previous: `ValueEffect`, `ProgressEffect`, `TimerEffect`, `UnlockableUnlockEffect`
 - Add/remove: `BuildingOpenEffect`, `BuildingCloseEffect`, `BlockBuildingEffect`, `ModifierEffect`
 - No-op: most others (`NotificationEffect`, `EventEffect`, `DummyEffect`, …)
 
