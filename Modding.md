@@ -66,7 +66,7 @@ Complete the [requirements](#requirements) above, then:
    ```python
    init 1 python:
        set_current_mod('mymod_key')                 # redirects assets + gates registration
-       my_event = Event(3, "mymod_scene", TimeCondition(daytime="d"),
+       my_event = Event(EVENT_RANDOM, "mymod_scene", TimeCondition(daytime="d"),
            Pattern("main", "images/mymod_scene <step>.webp"))
        cafeteria_events["order_food"].add_event(my_event)
    ```
@@ -188,6 +188,7 @@ set_current_mod('mymod_key')
   `thumbnail`s, teaser `image`s, `Picto` icons, item images) are prefixed with your
   mod's path (`mods/MyMod/`). Write **plain paths relative to your mod root** —
   `Pattern("main", "images/foo <step>.webp")` — never `mods/MyMod/...`.
+  A leading slash (`/images/foo.webp`) is stripped, so it does not break the path.
 - **Active-state gating:** registration functions check `is_mod_active('mymod_key')`
   and no-op while your mod is off. That is why disabled mods inject no content.
   Only the registration is gated: your `define`s, screens and `init python` code
@@ -216,7 +217,7 @@ then add to a pool:
 ```python
 init 1 python:
     set_current_mod('mymod_key')
-    my_event = Event(3, "mymod_scene",
+    my_event = Event(EVENT_RANDOM, "mymod_scene",
         TimeCondition(daytime="d"),
         Pattern("main", "images/mymod_scene <step>.webp"))
     cafeteria_events["order_food"].add_event(my_event)     # no-op if the mod is off
@@ -302,11 +303,11 @@ key, so selection, menus, highlights and the kink prompt treat it like any other
 init 2 python:
     set_current_mod('mymod_key')
 
-    # play your own scene, keep the definition (conditions, images, priority)
+    # play your own scene, keep the definition (conditions, images, select type)
     set_event_label("truth_or_dare_1", "mymod_truth_or_dare_1", title = "Truth or Dare (My Mod)")
 
     # replace the whole definition; the new event must carry the same key
-    replace_event("truth_or_dare_2", Event(3, "truth_or_dare_2",
+    replace_event("truth_or_dare_2", Event(EVENT_RANDOM, "truth_or_dare_2",
         TimeCondition(daytime = "n"), KinkCondition("mymod_kink"),
         Pattern("main", "images/mymod_truth_or_dare_2 <step>.webp"),
         label = "mymod_truth_or_dare_2"))
@@ -428,7 +429,7 @@ init -97 python:
 init 1 python:
     set_current_mod('snackmod_suit')
 
-    snackmod_chat = Event(3, "snackmod_snack_chat",
+    snackmod_chat = Event(EVENT_RANDOM, "snackmod_snack_chat",
         TimeCondition(daytime="d"),
         RandomListSelector("snack", "muffin", "apple", "bento"),
         Pattern("main", "images/snack_chat <snack> <step>.webp"),
@@ -446,7 +447,7 @@ label snackmod_snack_chat(**kwargs):
     $ image.show(1)
     miwa.think "...maybe I'll grab two."
     call change_stats_with_modifier(happiness=SMALL) from _snackmod_1
-    $ end_event("new_daytime", **kwargs)
+    $ end_event(END_NEW_DAYTIME, **kwargs)
 ```
 
 Assets (referenced as `images/…`, resolved to `mods/SnackMod/images/…`):
@@ -506,7 +507,7 @@ in `register_mod` on updates (players re-enable afterward).
 
 `register_mod(key, name, version, path, description=…, author=…, translations=[…], kinks=[…])` ·
 `set_current_mod(key)` · `is_mod_active(key)` · `get_mod_path(key)` /
-`get_current_mod_path()` · `register_start_method(label)` ·
+`get_current_mod_path()` · `get_mod_asset_path(path, key=None)` · `register_start_method(label)` ·
 `replace_event(key, event)` · `set_event_label(key, label, title=None)` ·
 `add_event_conditions(key, *conditions)` · `add_person_relations(person, **relations)`.
 
